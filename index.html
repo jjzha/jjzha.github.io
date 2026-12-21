@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mike Zhang — Postdoctoral Researcher</title>
+<title>Mike Zhang</title>
 
 <meta name="description" content="Mike Zhang is a Postdoctoral Researcher at the University of Copenhagen and the Pioneer Centre for Artificial Intelligence, working on multilingual LLM post-training, NLP applications, and the influence of AI on society.">
 <meta name="author" content="Mike Zhang">
@@ -11,16 +11,16 @@
 
 <meta property="og:type" content="profile">
 <meta property="og:url" content="https://jjzha.github.io/">
-<meta property="og:title" content="Mike Zhang — Postdoctoral Researcher">
-<meta property="og:description" content="Postdoctoral Researcher at the University of Copenhagen &amp; the Pioneer Centre for Artificial Intelligence. Multilingual LLM post-training, NLP applications, and AI in society.">
+<meta property="og:title" content="Mike Zhang">
+<meta property="og:description" content="Postdoctoral Researcher at the University of Copenhagen &amp; the Pioneer Centre for Artificial Intelligence.">
 <meta property="og:image" content="https://jjzha.github.io/mike_zhang.jpg">
 <meta name="twitter:card" content="summary">
 
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%232647c9'/%3E%3Ctext x='32' y='43' font-family='Helvetica,Arial,sans-serif' font-size='30' font-weight='700' letter-spacing='-2' fill='%23ffffff' text-anchor='middle'%3EMZ%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23111827'/%3E%3Ctext x='32' y='42' font-family='Inter,Helvetica,Arial,sans-serif' font-size='28' font-weight='600' letter-spacing='-1' fill='%23ffffff' text-anchor='middle'%3EMZ%3C/text%3E%3C/svg%3E">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 
 <script>
     (function () {
@@ -35,49 +35,50 @@
 
 <style>
     :root {
-        --bg:       #fbfbf9;
-        --surface:  #f2f2ee;
-        --ink:      #131315;
-        --ink-2:    #3d3d42;
-        --muted:    #75757c;
-        --line:     #e2e2dc;
-        --line-2:   #ededE7;
-        --accent:   #2647c9;
-        --accent-2: #1b36a8;
-        --shadow:   rgba(19, 19, 21, 0.10);
+        --bg:          #ffffff;
+        --surface:     #f7f7f8;
+        --ink:         #111827;
+        --ink-2:       #374151;
+        --muted:       #6b7280;
+        --border:      #e5e7eb;
+        --border-soft: #f0f1f3;
+        --link:        #1d4ed8;
+        --link-hover:  #1e40af;
+        --on-ink:      #ffffff;
         color-scheme: light;
     }
 
     @media (prefers-color-scheme: dark) {
         :root:not([data-theme="light"]) {
-            --bg:       #1b1b1e;
-            --surface:  #232327;
-            --ink:      #f0f0f2;
-            --ink-2:    #c7c7cd;
-            --muted:    #8e8e97;
-            --line:     #34343a;
-            --line-2:   #28282d;
-            --accent:   #93aaff;
-            --accent-2: #adc0ff;
-            --shadow:   rgba(0, 0, 0, 0.55);
+            --bg:          #111214;
+            --surface:     #1a1c20;
+            --ink:         #f3f4f6;
+            --ink-2:       #d1d5db;
+            --muted:       #9ca3af;
+            --border:      #272a30;
+            --border-soft: #1e2025;
+            --link:        #60a5fa;
+            --link-hover:  #93c5fd;
+            --on-ink:      #111214;
             color-scheme: dark;
         }
     }
+
     :root[data-theme="dark"] {
-        --bg:       #1b1b1e;
-        --surface:  #232327;
-        --ink:      #f0f0f2;
-        --ink-2:    #c7c7cd;
-        --muted:    #8e8e97;
-        --line:     #34343a;
-        --line-2:   #28282d;
-        --accent:   #93aaff;
-        --accent-2: #adc0ff;
-        --shadow:   rgba(0, 0, 0, 0.55);
+        --bg:          #111214;
+        --surface:     #1a1c20;
+        --ink:         #f3f4f6;
+        --ink-2:       #d1d5db;
+        --muted:       #9ca3af;
+        --border:      #272a30;
+        --border-soft: #1e2025;
+        --link:        #60a5fa;
+        --link-hover:  #93c5fd;
+        --on-ink:      #111214;
         color-scheme: dark;
     }
 
-    * { box-sizing: border-box; }
+    *, *::before, *::after { box-sizing: border-box; }
 
     html {
         scroll-behavior: smooth;
@@ -89,321 +90,132 @@
         margin: 0;
         background: var(--bg);
         color: var(--ink-2);
-        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-        font-size: 1.0625rem;
-        line-height: 1.68;
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        font-size: 0.9375rem;
+        line-height: 1.65;
         -webkit-font-smoothing: antialiased;
-        font-feature-settings: 'kern' 1, 'liga' 1, 'cv05' 1;
-        transition: background-color 0.35s ease, color 0.35s ease;
     }
 
-    ::selection { background: var(--accent); color: #fff; }
-
-    a { color: var(--accent); text-decoration: none; }
-    a:hover { color: var(--accent-2); }
+    a {
+        color: var(--link);
+        text-decoration: none;
+    }
+    a:hover {
+        color: var(--link-hover);
+        text-decoration: underline;
+        text-underline-offset: 2px;
+    }
 
     :focus-visible {
-        outline: 2px solid var(--accent);
-        outline-offset: 3px;
-        border-radius: 2px;
-    }
-
-    .mono {
-        font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
-        font-variant-ligatures: none;
-    }
-
-    /* ---------- Shell ---------- */
-    .shell {
-        display: grid;
-        grid-template-columns: 17.5rem minmax(0, 1fr);
-        gap: 0 5.5rem;
-        max-width: 74rem;
-        margin: 0 auto;
-        padding: clamp(3rem, 7vw, 5.5rem) clamp(1.5rem, 5vw, 4rem) 5rem;
-    }
-
-    /* ---------- Rail ---------- */
-    .rail { align-self: start; }
-    @media (min-width: 62rem) and (min-height: 44rem) {
-        .rail { position: sticky; top: clamp(3rem, 7vw, 5.5rem); }
-    }
-
-    .portrait {
-        display: block;
-        width: 100%;
-        max-width: 11.5rem;
-        aspect-ratio: 4 / 5;
-        object-fit: cover;
-        object-position: center 22%;
+        outline: 2px solid var(--link);
+        outline-offset: 2px;
         border-radius: 3px;
-        box-shadow: 0 1px 0 var(--line), 0 18px 40px -24px var(--shadow);
     }
 
-    .rail h1 {
-        font-size: 2rem;
-        font-weight: 600;
-        letter-spacing: -0.035em;
-        line-height: 1.05;
-        color: var(--ink);
-        margin: 1.75rem 0 0.85rem;
-    }
-
-    .role {
-        font-size: 0.875rem;
-        line-height: 1.55;
-        color: var(--muted);
-        margin: 0;
-    }
-    .role strong {
-        display: block;
-        font-weight: 500;
-        color: var(--ink-2);
-    }
-
-    .rail-rule {
-        height: 1px;
-        background: var(--line);
-        border: 0;
-        margin: 1.6rem 0;
-    }
-
-    /* Table of contents */
-    .toc { list-style: none; padding: 0; margin: 0 0 1.6rem; }
-    .toc a {
-        display: flex;
-        align-items: center;
-        gap: 0.6rem;
-        padding: 0.3rem 0;
+    .skip-link {
+        position: fixed;
+        top: 0.75rem; left: 0.75rem;
+        padding: 0.45rem 0.75rem;
+        background: var(--ink);
+        color: var(--on-ink);
         font-size: 0.8125rem;
         font-weight: 500;
-        color: var(--muted);
-        transition: color 0.2s;
+        border-radius: 5px;
+        transform: translateY(-200%);
+        z-index: 100;
     }
-    .toc a::before {
-        content: "";
-        width: 0.9rem; height: 1px;
-        background: var(--line);
-        transition: width 0.28s cubic-bezier(0.22, 0.61, 0.36, 1), background-color 0.2s;
-    }
-    .toc a:hover { color: var(--ink); }
-    .toc a.active { color: var(--ink); }
-    .toc a.active::before { width: 1.8rem; background: var(--accent); }
+    .skip-link:focus { transform: translateY(0); color: var(--on-ink); text-decoration: none; }
 
-    /* Rail links */
-    .rail-links { list-style: none; padding: 0; margin: 0; }
-    .rail-links li { margin-bottom: 0.15rem; }
-    .rail-links a {
+    /* ---------- Layout ---------- */
+    .wrap {
+        max-width: 46rem;
+        margin: 0 auto;
+        padding: clamp(2.25rem, 6vw, 4rem) 1.25rem 4rem;
+    }
+
+    /* ---------- Header ---------- */
+    .site-header {
         display: flex;
-        align-items: baseline;
+        align-items: center;
         justify-content: space-between;
-        gap: 1rem;
-        padding: 0.32rem 0;
-        font-size: 0.8125rem;
-        font-weight: 500;
-        color: var(--ink-2);
-        border-bottom: 1px solid transparent;
-        transition: color 0.2s, border-color 0.25s;
+        gap: 1.25rem;
+        padding-bottom: 1.4rem;
     }
-    .rail-links a:hover { color: var(--accent); border-bottom-color: var(--line); }
-    .rail-links .ext {
-        font-size: 0.68rem;
-        color: var(--muted);
-        transition: transform 0.25s cubic-bezier(0.22, 0.61, 0.36, 1), color 0.2s;
-    }
-    .rail-links a:hover .ext { color: var(--accent); transform: translate(2px, -2px); }
 
-    /* ---------- Content ---------- */
-    main { max-width: 40rem; padding-top: 0.35rem; }
-
-    section { scroll-margin-top: 2rem; }
-    section + section { margin-top: 4.5rem; }
-
-    .sec-head {
+    .profile {
         display: flex;
         align-items: center;
-        gap: 0.9rem;
-        margin: 0 0 1.6rem;
-        padding-bottom: 0.85rem;
-        border-bottom: 1px solid var(--line);
-        font-size: 0.6875rem;
-        font-weight: 500;
-        letter-spacing: 0.16em;
-        text-transform: uppercase;
-        color: var(--ink);
+        gap: 1.25rem;
+        min-width: 0;
     }
-    .sec-head .num { color: var(--accent); }
 
-    .lede { font-size: 1.1875rem; line-height: 1.6; color: var(--ink); letter-spacing: -0.011em; }
-    p { margin: 0 0 1.15rem; text-wrap: pretty; }
-    p:last-child { margin-bottom: 0; }
+    .avatar {
+        width: 5.5rem;
+        height: 5.5rem;
+        border-radius: 50%;
+        object-fit: cover;
+        object-position: center 20%;
+        flex-shrink: 0;
+        border: 1px solid var(--border);
+        background: var(--surface);
+    }
 
-    .body-link {
-        color: var(--ink);
-        border-bottom: 1px solid var(--accent);
-        padding-bottom: 0.5px;
-        transition: background-color 0.25s, color 0.2s;
-    }
-    .body-link:hover { background: var(--accent); color: #fff; border-bottom-color: var(--accent); }
-
-    /* Tags */
-    .tags { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 1.6rem; padding: 0; list-style: none; }
-    .tags li {
-        font-size: 0.6875rem;
-        letter-spacing: 0.06em;
-        text-transform: uppercase;
-        color: var(--muted);
-        border: 1px solid var(--line);
-        border-radius: 2px;
-        padding: 0.3rem 0.6rem;
-        transition: color 0.2s, border-color 0.2s;
-    }
-    .tags li:hover { color: var(--ink); border-color: var(--muted); }
-
-    /* ---------- News ---------- */
-    .news { list-style: none; padding: 0; margin: 0; }
-    .news li {
-        display: grid;
-        grid-template-columns: 5.25rem minmax(0, 1fr);
-        gap: 0 1.5rem;
-        padding: 1.05rem 0;
-        border-bottom: 1px solid var(--line-2);
-        font-size: 0.96875rem;
-        line-height: 1.62;
-    }
-    .news li:first-child { padding-top: 0; }
-    .news li:last-child { border-bottom: 0; }
-    .news .date {
-        font-size: 0.6875rem;
-        letter-spacing: 0.07em;
-        text-transform: uppercase;
-        color: var(--muted);
-        padding-top: 0.28rem;
-        white-space: nowrap;
-    }
-    .news li:first-child .date { color: var(--accent); }
-    .ref {
-        font-size: 0.8125rem;
-        color: var(--accent);
-        padding: 0 0.05rem;
-        border-bottom: 1px solid transparent;
-        transition: border-color 0.2s;
-    }
-    .ref:hover { border-bottom-color: var(--accent); }
-
-    /* ---------- Publications ---------- */
-    .pubs { list-style: none; padding: 0; margin: 0 0 1.9rem; }
-    .pubs > li {
-        display: grid;
-        grid-template-columns: 5.25rem minmax(0, 1fr);
-        gap: 0 1.5rem;
-        padding: 1.35rem 0;
-        border-bottom: 1px solid var(--line-2);
-    }
-    .pubs > li:first-child { padding-top: 0; }
-    .pubs > li:last-child { border-bottom: 0; }
-
-    .pub-year {
-        font-size: 0.6875rem;
-        letter-spacing: 0.07em;
-        color: var(--muted);
-        padding-top: 0.32rem;
-    }
-    .pub-venue {
-        display: block;
-        font-size: 0.6875rem;
-        letter-spacing: 0.1em;
-        text-transform: uppercase;
-        color: var(--accent);
-        margin-bottom: 0.45rem;
-    }
-    .pub-title {
-        display: block;
-        font-size: 1.03125rem;
+    .profile-text h1 {
+        margin: 0 0 0.2rem;
+        font-size: 1.5rem;
         font-weight: 600;
-        letter-spacing: -0.014em;
-        line-height: 1.4;
+        letter-spacing: -0.02em;
+        line-height: 1.2;
         color: var(--ink);
-        margin-bottom: 0.4rem;
-        text-wrap: pretty;
-        transition: color 0.2s;
     }
-    .pub-title:hover { color: var(--accent); }
-    .pub-authors {
+
+    .affiliation {
+        margin: 0 0 0.55rem;
         font-size: 0.875rem;
-        line-height: 1.55;
+        line-height: 1.45;
         color: var(--muted);
-        margin-bottom: 0.55rem;
-    }
-    .pub-authors .me { color: var(--ink-2); font-weight: 600; }
-    .pub-links { display: flex; flex-wrap: wrap; gap: 0.9rem; }
-    .pub-links a {
-        font-size: 0.6875rem;
-        letter-spacing: 0.09em;
-        text-transform: uppercase;
-        color: var(--muted);
-        border-bottom: 1px solid var(--line);
-        padding-bottom: 1px;
-        transition: color 0.2s, border-color 0.2s;
-    }
-    .pub-links a:hover { color: var(--accent); border-bottom-color: var(--accent); }
-
-    .note { font-size: 0.9375rem; color: var(--muted); }
-
-    /* ---------- Contact ---------- */
-    .contact { list-style: none; padding: 0; margin: 0; }
-    .contact li {
-        display: grid;
-        grid-template-columns: 5.25rem minmax(0, 1fr);
-        gap: 0 1.5rem;
-        padding: 0.72rem 0;
-        border-bottom: 1px solid var(--line-2);
-        font-size: 0.96875rem;
-    }
-    .contact li:last-child { border-bottom: 0; }
-    .contact .k {
-        font-size: 0.6875rem;
-        letter-spacing: 0.07em;
-        text-transform: uppercase;
-        color: var(--muted);
-        padding-top: 0.24rem;
     }
 
-    /* ---------- Footer ---------- */
-    footer {
-        grid-column: 1 / -1;
-        margin-top: 5rem;
-        padding-top: 1.5rem;
-        border-top: 1px solid var(--line);
+    .links {
         display: flex;
         flex-wrap: wrap;
-        justify-content: space-between;
-        gap: 0.5rem 1.5rem;
-        font-size: 0.6875rem;
-        letter-spacing: 0.07em;
-        text-transform: uppercase;
-        color: var(--muted);
+        align-items: center;
+        gap: 0.25rem 0.85rem;
+        font-size: 0.84rem;
     }
 
-    /* ---------- Theme toggle ---------- */
+    .email-btn {
+        appearance: none;
+        background: none;
+        border: 0;
+        padding: 0;
+        font: inherit;
+        color: var(--link);
+        cursor: pointer;
+    }
+    .email-btn:hover { color: var(--link-hover); text-decoration: underline; text-underline-offset: 2px; }
+
     .theme-toggle {
-        position: fixed;
-        top: 1.35rem; right: 1.35rem;
-        z-index: 10;
-        width: 2.15rem; height: 2.15rem;
+        align-self: flex-start;
+        flex-shrink: 0;
+        width: 2rem;
+        height: 2rem;
         display: inline-flex;
         align-items: center;
         justify-content: center;
         padding: 0;
-        border: 1px solid var(--line);
-        border-radius: 3px;
-        background: var(--bg);
+        background: transparent;
+        border: 1px solid var(--border);
+        border-radius: 6px;
         color: var(--muted);
         cursor: pointer;
-        transition: color 0.2s, border-color 0.2s;
     }
-    .theme-toggle:hover { color: var(--ink); border-color: var(--muted); }
-    .theme-toggle svg { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; }
+    .theme-toggle:hover { color: var(--ink); background: var(--surface); }
+    .theme-toggle svg {
+        width: 15px; height: 15px;
+        fill: none; stroke: currentColor;
+        stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round;
+    }
     .icon-moon { display: none; }
     @media (prefers-color-scheme: dark) {
         :root:not([data-theme="light"]) .icon-moon { display: block; }
@@ -411,202 +223,758 @@
     }
     :root[data-theme="dark"] .icon-moon { display: block; }
     :root[data-theme="dark"] .icon-sun  { display: none; }
-    :root[data-theme="light"] .icon-sun  { display: block; }
+    :root[data-theme="light"] .icon-sun { display: block; }
     :root[data-theme="light"] .icon-moon { display: none; }
     html:not(.js) .theme-toggle { display: none; }
 
-    .sr-only {
-        position: absolute; width: 1px; height: 1px;
-        padding: 0; margin: -1px; overflow: hidden;
-        clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+    /* ---------- Sections ---------- */
+    section {
+        margin-top: 2.25rem;
     }
 
-    /* ---------- Reveal ---------- */
-    @keyframes rise {
-        from { opacity: 0; transform: translateY(10px); }
-        to   { opacity: 1; transform: translateY(0); }
-    }
-    html.js .reveal { opacity: 0; }
-    html.js .reveal.in { animation: rise 0.7s cubic-bezier(0.22, 0.61, 0.36, 1) forwards; }
-    .d1 { animation-delay: 0.04s; }
-    .d2 { animation-delay: 0.12s; }
-    .d3 { animation-delay: 0.20s; }
-
-    /* ---------- Narrow ---------- */
-    @media (max-width: 62rem) {
-        .shell { grid-template-columns: minmax(0, 1fr); gap: 0; }
-        .rail { margin-bottom: 3.25rem; }
-        .portrait { max-width: 8rem; aspect-ratio: 1 / 1; }
-        .rail h1 { font-size: 2.35rem; margin-top: 1.5rem; }
-        .toc { display: none; }
-        .rail-links { display: flex; flex-wrap: wrap; gap: 0 1.5rem; }
-        .rail-links li { margin: 0; }
-        .rail-links a { border-bottom: 1px solid var(--line); }
-        main { max-width: none; }
-    }
-    @media (max-width: 34rem) {
-        .news li, .pubs > li, .contact li { grid-template-columns: minmax(0, 1fr); gap: 0.4rem 0; }
-        .news .date, .pub-year, .contact .k { padding-top: 0; }
+    h2 {
+        margin: 0 0 0.9rem;
+        font-size: 1.0625rem;
+        font-weight: 600;
+        letter-spacing: -0.01em;
+        color: var(--ink);
     }
 
-    @media (prefers-reduced-motion: reduce) {
-        html { scroll-behavior: auto; }
-        html.js .reveal { opacity: 1; }
-        html.js .reveal.in { animation: none; }
-        *, *::before, *::after { transition-duration: 0.01ms !important; }
-        .portrait { transform: none; }
+    p {
+        margin: 0 0 0.85rem;
+        text-wrap: pretty;
+    }
+    p:last-child { margin-bottom: 0; }
+
+    /* ---------- News ---------- */
+    .news-list {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+    .news-list li {
+        display: grid;
+        grid-template-columns: 4.75rem minmax(0, 1fr);
+        gap: 0.25rem 1rem;
+        padding: 0.5rem 0;
+        border-bottom: 1px solid var(--border-soft);
+        font-size: 0.9rem;
+    }
+    .news-list li:first-child { padding-top: 0; }
+    .news-list li:last-child  { border-bottom: 0; padding-bottom: 0; }
+    .news-date {
+        color: var(--muted);
+        font-size: 0.8125rem;
+        font-variant-numeric: tabular-nums;
+        padding-top: 0.1rem;
+        white-space: nowrap;
+    }
+
+    /* ---------- Publications ---------- */
+    .pub-header {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 0.65rem 1rem;
+        margin-bottom: 0.85rem;
+    }
+    .pub-header h2 { margin: 0; }
+
+    .pub-tabs {
+        display: inline-flex;
+        gap: 0.25rem;
+        background: var(--surface);
+        padding: 0.2rem;
+        border-radius: 6px;
+        border: 1px solid var(--border);
+    }
+    .tab-btn {
+        appearance: none;
+        border: 0;
+        background: transparent;
+        color: var(--muted);
+        font: inherit;
+        font-size: 0.8rem;
+        font-weight: 500;
+        padding: 0.25rem 0.65rem;
+        border-radius: 4px;
+        cursor: pointer;
+    }
+    .tab-btn:hover { color: var(--ink); }
+    .tab-btn[aria-pressed="true"] {
+        background: var(--bg);
+        color: var(--ink);
+        box-shadow: 0 1px 2px rgba(0,0,0,0.06);
+    }
+
+    .pub-controls {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 0.65rem;
+        margin-bottom: 1.15rem;
+    }
+
+    .topic-filters {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.35rem;
+    }
+
+    .filter-btn {
+        appearance: none;
+        border: 1px solid var(--border);
+        background: transparent;
+        color: var(--muted);
+        font: inherit;
+        font-size: 0.78rem;
+        font-weight: 500;
+        padding: 0.25rem 0.65rem;
+        border-radius: 999px;
+        cursor: pointer;
+    }
+    .filter-btn:hover { color: var(--ink); border-color: var(--muted); }
+    .filter-btn[aria-pressed="true"] {
+        background: var(--ink);
+        border-color: var(--ink);
+        color: var(--on-ink);
+    }
+
+    .pub-search {
+        font: inherit;
+        font-size: 0.8125rem;
+        color: var(--ink);
+        background: var(--bg);
+        border: 1px solid var(--border);
+        border-radius: 6px;
+        padding: 0.3rem 0.65rem;
+        width: 12.5rem;
+    }
+    .pub-search::placeholder { color: var(--muted); }
+
+    .year-heading {
+        margin: 1.4rem 0 0.4rem;
+        font-size: 0.8125rem;
+        font-weight: 600;
+        color: var(--muted);
+        font-variant-numeric: tabular-nums;
+    }
+    .year-heading:first-child { margin-top: 0; }
+
+    .pub-list {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+
+    .pub-item {
+        padding: 0.7rem 0;
+        border-bottom: 1px solid var(--border-soft);
+    }
+    .pub-item:last-child { border-bottom: 0; }
+
+    .pub-title {
+        display: inline;
+        font-weight: 500;
+        color: var(--ink);
+    }
+    .pub-title:hover { color: var(--link); }
+
+    .pub-authors {
+        margin-top: 0.15rem;
+        font-size: 0.84rem;
+        line-height: 1.5;
+        color: var(--muted);
+    }
+    .pub-authors strong {
+        color: var(--ink-2);
+        font-weight: 600;
+    }
+    .author-toggle {
+        appearance: none;
+        background: none;
+        border: 0;
+        padding: 0;
+        margin-left: 0.3rem;
+        font: inherit;
+        font-size: 0.78rem;
+        color: var(--muted);
+        cursor: pointer;
+    }
+    .author-toggle:hover {
+        color: var(--ink);
+        text-decoration: underline;
+        text-underline-offset: 2px;
+    }
+
+    .pub-meta {
+        margin-top: 0.2rem;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 0.25rem 0.7rem;
+        font-size: 0.8rem;
+        color: var(--muted);
+    }
+    .pub-venue {
+        color: var(--ink-2);
+        font-weight: 500;
+    }
+    .pub-note {
+        color: var(--muted);
+        font-style: italic;
+    }
+
+    .pub-action {
+        appearance: none;
+        background: none;
+        border: 0;
+        padding: 0;
+        font: inherit;
+        font-size: 0.78rem;
+        color: var(--link);
+        cursor: pointer;
+    }
+    .pub-action:hover { color: var(--link-hover); text-decoration: underline; text-underline-offset: 2px; }
+
+    .bib-box {
+        margin-top: 0.55rem;
+        padding: 0.7rem 0.8rem;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 6px;
+    }
+    .bib-box[hidden] { display: none; }
+    .bib-bar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 0.4rem;
+        font-size: 0.75rem;
+        color: var(--muted);
+    }
+    .copy-btn {
+        appearance: none;
+        border: 1px solid var(--border);
+        background: var(--bg);
+        color: var(--ink);
+        font: inherit;
+        font-size: 0.75rem;
+        font-weight: 500;
+        padding: 0.18rem 0.55rem;
+        border-radius: 4px;
+        cursor: pointer;
+    }
+    .copy-btn:hover { border-color: var(--muted); }
+    .bib-pre {
+        margin: 0;
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 0.75rem;
+        line-height: 1.5;
+        color: var(--ink-2);
+        overflow-x: auto;
+        white-space: pre;
+    }
+
+    .pub-empty {
+        padding: 1.25rem 0;
+        font-size: 0.875rem;
+        color: var(--muted);
+    }
+
+    .pub-more-row {
+        margin-top: 1rem;
+        font-size: 0.875rem;
+        color: var(--muted);
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 0.5rem 1rem;
+    }
+
+    /* ---------- Page Tabs ---------- */
+    .page-tabs {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.15rem 1.25rem;
+        margin: 0;
+        padding: 0;
+        border-bottom: 1px solid var(--border);
+    }
+    .page-tab {
+        appearance: none;
+        background: none;
+        border: 0;
+        border-bottom: 2px solid transparent;
+        margin-bottom: -1px;
+        padding: 0.7rem 0;
+        font: inherit;
+        font-size: 0.84rem;
+        font-weight: 500;
+        color: var(--muted);
+        cursor: pointer;
+    }
+    .page-tab:hover { color: var(--ink); }
+    .page-tab[aria-selected="true"] {
+        color: var(--ink);
+        border-bottom-color: var(--ink);
+    }
+
+    .tab-panel[hidden] { display: none; }
+    .tab-panel > section:first-child { margin-top: 1.75rem; }
+
+    /* ---------- Compact CV Lists ---------- */
+    .subhead {
+        margin: 1.25rem 0 0.45rem;
+        font-size: 0.8125rem;
+        font-weight: 600;
+        color: var(--muted);
+    }
+    .subhead:first-of-type { margin-top: 0; }
+
+    .kv-list {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+    .kv-list li {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 0.25rem 1.25rem;
+        padding: 0.45rem 0;
+        border-bottom: 1px solid var(--border-soft);
+        font-size: 0.89rem;
+    }
+    .kv-list li:first-child { padding-top: 0; }
+    .kv-list li:last-child  { border-bottom: 0; padding-bottom: 0; }
+    .kv-list li[hidden]     { display: none; }
+
+    .kv-main { min-width: 0; }
+    .kv-title { font-weight: 500; color: var(--ink); }
+    .kv-sub {
+        display: block;
+        font-size: 0.83rem;
+        color: var(--muted);
+        margin-top: 0.08rem;
+    }
+    .kv-right {
+        font-size: 0.8125rem;
+        color: var(--muted);
+        white-space: nowrap;
+        font-variant-numeric: tabular-nums;
+        flex-shrink: 0;
+    }
+
+    .role-tag {
+        display: inline-block;
+        font-size: 0.72rem;
+        font-weight: 500;
+        color: var(--muted);
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 4px;
+        padding: 0.03rem 0.4rem;
+        margin-left: 0.35rem;
+        vertical-align: 1px;
+    }
+
+    .list-toggle-wrap {
+        margin-top: 0.65rem;
+    }
+
+    /* ---------- Footer ---------- */
+    footer {
+        margin-top: 3rem;
+        padding-top: 1.25rem;
+        border-top: 1px solid var(--border);
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 0.4rem 1.25rem;
+        font-size: 0.8rem;
+        color: var(--muted);
+    }
+
+    /* ---------- Responsive ---------- */
+    @media (max-width: 38rem) {
+        .site-header { align-items: flex-start; }
+        .profile { gap: 1rem; }
+        .avatar { width: 4.5rem; height: 4.5rem; }
+        .news-list li { grid-template-columns: minmax(0, 1fr); gap: 0.1rem; }
+        .kv-list li { flex-direction: column; gap: 0.1rem; }
+        .kv-right { white-space: normal; }
+        .pub-search { width: 100%; }
     }
 
     @media print {
-        :root { --bg: #fff; --ink: #000; --ink-2: #000; --muted: #444; --line: #ccc; --line-2: #ddd; --accent: #000; }
-        .theme-toggle, .toc { display: none; }
-        .shell { display: block; max-width: none; padding: 0; }
-        .rail { margin-bottom: 2rem; }
-        .portrait { max-width: 7rem; }
-        html.js .reveal { opacity: 1; }
-        section + section { margin-top: 2rem; }
-        .news li, .pubs > li { break-inside: avoid; }
-        .pub-links a::after { content: " " attr(href); font-size: 7pt; letter-spacing: 0; text-transform: none; }
+        :root { --bg: #fff; --surface: #f8f8f8; --ink: #000; --ink-2: #111; --muted: #444; --border: #ccc; --border-soft: #e5e5e5; --link: #000; }
+        .theme-toggle, .page-tabs, .pub-tabs, .pub-controls, .pub-action, .bib-box, .skip-link { display: none !important; }
+        .tab-panel[hidden] { display: block !important; }
+        .wrap { padding: 0; max-width: none; }
+        .pub-item, .kv-list li { break-inside: avoid; }
     }
 </style>
 </head>
 <body>
 
-<button class="theme-toggle" type="button" id="theme-toggle" aria-label="Toggle light or dark theme" title="Toggle light / dark theme">
-    <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.4v2.3M12 19.3v2.3M4.2 4.2l1.6 1.6M18.2 18.2l1.6 1.6M2.4 12h2.3M19.3 12h2.3M4.2 19.8l1.6-1.6M18.2 5.8l1.6-1.6"/></svg>
-    <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.6A8.6 8.6 0 1 1 9.4 3.5a7 7 0 0 0 11.1 11.1z"/></svg>
-</button>
+<a class="skip-link" href="#main">Skip to main content</a>
 
-<div class="shell">
+<div class="wrap">
+    <header class="site-header">
+        <div class="profile">
+            <img class="avatar" src="mike_zhang.jpg" alt="Mike Zhang" width="585" height="667" fetchpriority="high" decoding="async">
+            <div class="profile-text">
+                <h1>Mike Zhang</h1>
+                <p class="affiliation">Postdoctoral Researcher &middot; University of Copenhagen &amp; Pioneer Centre for AI</p>
+                <nav class="links" aria-label="Profile links">
+                    <a href="https://scholar.google.nl/citations?user=Zw6i1v0AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
+                    <a href="https://orcid.org/0000-0003-1218-5201" target="_blank" rel="noopener">ORCID</a>
+                    <a href="https://github.com/jjzha" target="_blank" rel="noopener">GitHub</a>
+                    <a href="https://hf.co/jjzha" target="_blank" rel="noopener">Hugging Face</a>
+                    <a href="https://linkedin.com/in/jjzha/" target="_blank" rel="noopener">LinkedIn</a>
+                    <button type="button" class="email-btn" id="copy-email" title="Copy mike.zhang@di.ku.dk">Email</button>
+                </nav>
+            </div>
+        </div>
 
-    <aside class="rail">
-        <img class="portrait reveal d1" src="mike_zhang.jpg" alt="Portrait of Mike Zhang">
-        <h1 class="reveal d1">Mike Zhang</h1>
-        <p class="role reveal d2">
-            <strong>Postdoctoral Researcher</strong>
-            University of Copenhagen<br>
-            Pioneer Centre for Artificial Intelligence
-        </p>
+        <button class="theme-toggle" type="button" id="theme-toggle" aria-label="Toggle color theme" title="Toggle color theme">
+            <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2.5 12h2M19.5 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.6A8.6 8.6 0 1 1 9.4 3.5a7 7 0 0 0 11.1 11.1z"/></svg>
+        </button>
+    </header>
 
-        <hr class="rail-rule reveal d2">
+    <nav class="page-tabs" role="tablist" aria-label="Site sections">
+        <button type="button" class="page-tab" role="tab" id="tab-home" data-tab="home" aria-controls="panel-home" aria-selected="true">Home</button>
+        <button type="button" class="page-tab" role="tab" id="tab-funding" data-tab="funding" aria-controls="panel-funding" aria-selected="false">Funding &amp; Awards</button>
+        <button type="button" class="page-tab" role="tab" id="tab-talks" data-tab="talks" aria-controls="panel-talks" aria-selected="false">Talks</button>
+        <button type="button" class="page-tab" role="tab" id="tab-teaching" data-tab="teaching" aria-controls="panel-teaching" aria-selected="false">Teaching</button>
+        <button type="button" class="page-tab" role="tab" id="tab-service" data-tab="service" aria-controls="panel-service" aria-selected="false">Service</button>
+        <button type="button" class="page-tab" role="tab" id="tab-background" data-tab="background" aria-controls="panel-background" aria-selected="false">Background</button>
+    </nav>
 
-        <nav aria-label="Sections">
-            <ul class="toc reveal d2">
-                <li><a href="#about" class="mono">About</a></li>
-                <li><a href="#news" class="mono">News</a></li>
-                <li><a href="#publications" class="mono">Publications</a></li>
-                <li><a href="#contact" class="mono">Contact</a></li>
-            </ul>
-        </nav>
-
-        <ul class="rail-links reveal d3">
-            <li><a href="cv-mike-zhang.pdf">Curriculum Vitae <span class="ext" aria-hidden="true">PDF</span></a></li>
-            <li><a href="https://scholar.google.nl/citations?user=Zw6i1v0AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar <span class="ext" aria-hidden="true">&#8599;</span></a></li>
-            <li><a href="https://github.com/jjzha" target="_blank" rel="noopener">GitHub <span class="ext" aria-hidden="true">&#8599;</span></a></li>
-            <li><a href="https://hf.co/jjzha" target="_blank" rel="noopener">Hugging Face <span class="ext" aria-hidden="true">&#8599;</span></a></li>
-            <li><a href="https://linkedin.com/in/jjzha/" target="_blank" rel="noopener">LinkedIn <span class="ext" aria-hidden="true">&#8599;</span></a></li>
-        </ul>
-    </aside>
-
-    <main>
-        <section id="about" class="reveal d2">
-            <h2 class="sec-head mono"><span class="num">01</span> About</h2>
-            <p class="lede">
-                I am a Postdoctoral Researcher at the University of Copenhagen &amp; the Pioneer Centre for
-                Artificial Intelligence in Copenhagen, Denmark. My current research focus is on
-                Multilingual LLM post-training, NLP applications, and the influence of AI on society.
+    <main id="main">
+        <!-- Home Tab: About, News, Publications -->
+        <div class="tab-panel" role="tabpanel" id="panel-home" aria-labelledby="tab-home">
+        <section id="about" aria-label="About">
+            <p>
+                I am a Postdoctoral Researcher at the University of Copenhagen and the Pioneer Centre for
+                Artificial Intelligence in Copenhagen, Denmark, working with Desmond Elliott and Ali Basirat.
+                My research focuses on multilingual LLM post-training, NLP applications, and the influence of AI on society.
             </p>
             <p>
-                Previously, I did a Postdoc at Aalborg University, where I worked on NLP and Education.
-                I completed my Ph.D. in Computer Science at the IT University of Copenhagen, defending my
-                thesis, <a class="body-link" href="https://arxiv.org/abs/2404.18977" target="_blank" rel="noopener">Computational Job Market Analysis with Natural Language Processing</a>,
-                in March 2024. I am still very much interested in these topics, so please reach out!
-            </p>
-            <ul class="tags mono">
-                <li>Multilingual LLM post-training</li>
-                <li>NLP applications</li>
-                <li>AI &amp; society</li>
-            </ul>
-        </section>
-
-        <section id="news" class="reveal d3">
-            <h2 class="sec-head mono"><span class="num">02</span> Recent News</h2>
-            <ul class="news">
-                <li>
-                    <span class="date mono">Aug 2026</span>
-                    <span>1 paper accepted at EMNLP about cross-lingual contrastive preference tuning on self-generations <a class="ref mono" href="https://arxiv.org/abs/2605.26293" target="_blank" rel="noopener">[1]</a>. See you in Budapest!</span>
-                </li>
-                <li>
-                    <span class="date mono">Jul 2026</span>
-                    <span>I will go to ACL to present <a class="ref mono" href="https://aclanthology.org/2026.findings-acl.561/" target="_blank" rel="noopener">[1]</a>, <a class="ref mono" href="https://aclanthology.org/2026.acl-long.1527/" target="_blank" rel="noopener">[2]</a>, <a class="ref mono" href="https://aclanthology.org/2026.acl-industry.100/" target="_blank" rel="noopener">[3]</a>. See you in San Diego! Feel free to reach out if you are interested in discussing these works.</span>
-                </li>
-                <li>
-                    <span class="date mono">Jan 2026</span>
-                    <span>1 paper accepted at ICLR on Kaleidoscope, a multilingual, multimodal exam dataset for evaluating MLLMs <a class="ref mono" href="https://openreview.net/pdf?id=zCYXhSy9UH" target="_blank" rel="noopener">[1]</a>. Congrats Isra!</span>
-                </li>
-                <li>
-                    <span class="date mono">Dec 2025</span>
-                    <span>I have joined the University of Copenhagen to work with Desmond Elliott and Ali Basirat.</span>
-                </li>
-            </ul>
-        </section>
-
-        <section id="publications" class="reveal d3">
-            <h2 class="sec-head mono"><span class="num">03</span> Selected Publications</h2>
-            <ul class="pubs">
-                <li>
-                    <span class="pub-year mono">2026</span>
-                    <div>
-                        <span class="pub-venue mono">EMNLP Findings</span>
-                        <a class="pub-title" href="https://arxiv.org/abs/2605.26293" target="_blank" rel="noopener">CroCo: Cross-Lingual Contrastive Preference Tuning on Self-Generations</a>
-                        <div class="pub-authors"><span class="me">Mike Zhang</span>, Ali Basirat, Desmond Elliott</div>
-                        <div class="pub-links mono"><a href="https://arxiv.org/abs/2605.26293" target="_blank" rel="noopener">Arxiv</a></div>
-                    </div>
-                </li>
-                <li>
-                    <span class="pub-year mono">2026</span>
-                    <div>
-                        <span class="pub-venue mono">ACL Findings</span>
-                        <a class="pub-title" href="https://aclanthology.org/2026.findings-acl.561/" target="_blank" rel="noopener">Follow the Path: Reasoning over Knowledge Graph Paths to Improve Large Language Model Factuality</a>
-                        <div class="pub-authors"><span class="me">Mike Zhang</span>, Johannes Bjerva, Russa Biswas</div>
-                        <div class="pub-links mono"><a href="https://aclanthology.org/2026.findings-acl.561/" target="_blank" rel="noopener">ACL Anthology</a></div>
-                    </div>
-                </li>
-                <li>
-                    <span class="pub-year mono">2022</span>
-                    <div>
-                        <span class="pub-venue mono">NAACL</span>
-                        <a class="pub-title" href="https://aclanthology.org/2022.naacl-main.366/" target="_blank" rel="noopener">SkillSpan: Hard and Soft Skill Extraction from English Job Postings</a>
-                        <div class="pub-authors"><span class="me">Mike Zhang</span>, Kristian Nørgaard Jensen, Sif Dam Sonniks, Barbara Plank</div>
-                        <div class="pub-links mono"><a href="https://aclanthology.org/2022.naacl-main.366/" target="_blank" rel="noopener">ACL Anthology</a></div>
-                    </div>
-                </li>
-            </ul>
-            <p class="note">
-                For the full and most up-to-date list, see my
-                <a class="body-link" href="https://scholar.google.nl/citations?user=Zw6i1v0AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar profile</a>.
+                Previously, I was a Postdoc at Aalborg University working on NLP and Education.
+                I completed my Ph.D. in Computer Science at the IT University of Copenhagen in March 2024, defending my thesis
+                <a href="https://arxiv.org/abs/2404.18977" target="_blank" rel="noopener">Computational Job Market Analysis with Natural Language Processing</a>.
+                I am always happy to chat about collaborations &mdash; feel free to reach out in any way at the top.
             </p>
         </section>
 
-        <section id="contact" class="reveal d3">
-            <h2 class="sec-head mono"><span class="num">04</span> Contact</h2>
-            <ul class="contact">
-                <li><span class="k mono">Email</span> <span class="mono">mike.zhang<span aria-hidden="true">(at)</span>di.ku.dk</span></li>
-                <li><span class="k mono">Location</span> <span>Copenhagen, Denmark</span></li>
-                <li><span class="k mono">Elsewhere</span> <span>
-                    <a class="body-link" href="https://github.com/jjzha" target="_blank" rel="noopener">github.com/jjzha</a>
-                    &nbsp;·&nbsp;
-                    <a class="body-link" href="https://hf.co/jjzha" target="_blank" rel="noopener">hf.co/jjzha</a>
-                </span></li>
+        <section id="news" aria-labelledby="news-heading">
+            <h2 id="news-heading">News</h2>
+            <ul class="news-list">
+                <li>
+                    <span class="news-date">Aug 2026</span>
+                    <span>Paper accepted at EMNLP Findings: <a href="https://aclanthology.org/2026.findings-emnlp.1369/" target="_blank" rel="noopener">CroCo</a>, on cross-lingual contrastive preference tuning on self-generations. See you in Budapest!</span>
+                </li>
+                <li>
+                    <span class="news-date">Jul 2026</span>
+                    <span>Presenting three papers at ACL in San Diego: <a href="https://aclanthology.org/2026.findings-acl.561/" target="_blank" rel="noopener">Follow the Path</a>, <a href="https://aclanthology.org/2026.acl-long.1527/" target="_blank" rel="noopener">CommonLID</a>, and <a href="https://aclanthology.org/2026.acl-industry.100/" target="_blank" rel="noopener">KPI Extraction from Earnings Calls</a>.</span>
+                </li>
+                <li>
+                    <span class="news-date">Jan 2026</span>
+                    <span>Paper accepted at ICLR: <a href="https://openreview.net/forum?id=zCYXhSy9UH" target="_blank" rel="noopener">Kaleidoscope</a>, a multilingual, multimodal exam dataset for evaluating MLLMs. Congrats Isra!</span>
+                </li>
+                <li>
+                    <span class="news-date">Dec 2025</span>
+                    <span>Joined the University of Copenhagen to work with Desmond Elliott and Ali Basirat.</span>
+                </li>
             </ul>
         </section>
+
+        <section id="publications" aria-labelledby="pubs-heading">
+            <div class="pub-header">
+                <h2 id="pubs-heading">Publications</h2>
+                <div class="pub-tabs" role="group" aria-label="Publication view">
+                    <button type="button" class="tab-btn" data-mode="selected" aria-pressed="true">Selected</button>
+                    <button type="button" class="tab-btn" data-mode="all" aria-pressed="false">All (<span id="pub-total">47</span>)</button>
+                </div>
+            </div>
+
+            <div class="pub-controls">
+                <div class="topic-filters" role="group" aria-label="Filter publications by topic">
+                    <button type="button" class="filter-btn" data-topic="all" aria-pressed="true">All</button>
+                    <button type="button" class="filter-btn" data-topic="multilingual" aria-pressed="false">Multilingual</button>
+                    <button type="button" class="filter-btn" data-topic="evaluation" aria-pressed="false">Evaluation</button>
+                    <button type="button" class="filter-btn" data-topic="job-market" aria-pressed="false">Job Market</button>
+                    <button type="button" class="filter-btn" data-topic="ie" aria-pressed="false">Information Extraction</button>
+                    <button type="button" class="filter-btn" data-topic="education" aria-pressed="false">Education</button>
+                </div>
+                <input type="search" class="pub-search" id="pub-search" placeholder="Filter by title, venue, author..." aria-label="Filter publications">
+            </div>
+
+            <div id="pub-container" aria-live="polite"></div>
+
+            <noscript>
+                <p>See the full list of publications on <a href="https://scholar.google.nl/citations?user=Zw6i1v0AAAAJ&amp;hl=en">Google Scholar</a>.</p>
+            </noscript>
+
+            <div class="pub-more-row" id="pub-footer-row">
+                <button type="button" class="pub-action" id="show-all-btn">Show all 47 publications</button>
+                <span>&middot;</span>
+                <a href="https://scholar.google.nl/citations?user=Zw6i1v0AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
+            </div>
+        </section>
+        </div>
+
+        <!-- Funding & Awards Tab -->
+        <div class="tab-panel" role="tabpanel" id="panel-funding" aria-labelledby="tab-funding" hidden>
+        <section id="funding" aria-labelledby="funding-heading">
+            <h2 id="funding-heading">Funding &amp; Awards</h2>
+
+            <h3 class="subhead">Grants &amp; Compute Funding</h3>
+            <ul class="kv-list">
+                <li>
+                    <div class="kv-main">
+                        <span class="kv-title">Carlsberg Foundation</span><span class="role-tag">Co-applicant</span>
+                        <span class="kv-sub">80,000 DKK (&approx; 10,700 EUR) &mdash; Organizing the Copenhagen NLP Symposium.</span>
+                    </div>
+                    <span class="kv-right">2026</span>
+                </li>
+                <li>
+                    <div class="kv-main">
+                        <span class="kv-title">NVIDIA Academic Grant Program</span><span class="role-tag">Co-applicant</span>
+                        <span class="kv-sub">32,000 GPU-hours (&approx; 120,000 EUR) &mdash; Multilingual pretraining of LLMs.</span>
+                    </div>
+                    <span class="kv-right">2026</span>
+                </li>
+                <li>
+                    <div class="kv-main">
+                        <span class="kv-title">Aalborg University</span><span class="role-tag">Co-applicant</span>
+                        <span class="kv-sub">91,930 DKK (&approx; 12,300 EUR) &mdash; Investigating and implementing local chatbots.</span>
+                    </div>
+                    <span class="kv-right">2024</span>
+                </li>
+                <li>
+                    <div class="kv-main">
+                        <span class="kv-title">Otto M&oslash;nsteds Fonden</span><span class="role-tag">Main applicant</span>
+                        <span class="kv-sub">7,500 DKK (&approx; 1,000 EUR) &mdash; Travel grant to attend ACL 2024.</span>
+                    </div>
+                    <span class="kv-right">2024</span>
+                </li>
+                <li>
+                    <div class="kv-main">
+                        <span class="kv-title">Aalborg University</span><span class="role-tag">Co-applicant</span>
+                        <span class="kv-sub">200,000 DKK (&approx; 26,800 EUR) &mdash; Training RAG models for FAQ answering.</span>
+                    </div>
+                    <span class="kv-right">2024</span>
+                </li>
+                <li>
+                    <div class="kv-main">
+                        <span class="kv-title">Danish e-infrastructure Consortium (DeiC)</span><span class="role-tag">Main applicant</span>
+                        <span class="kv-sub">75,000 GPU-hours (&approx; 90,000 EUR) &mdash; Training LLMs in the education domain.</span>
+                    </div>
+                    <span class="kv-right">2024</span>
+                </li>
+            </ul>
+
+            <h3 class="subhead">Honors &amp; Awards</h3>
+            <ul class="kv-list">
+                <li>
+                    <div class="kv-main">
+                        <span class="kv-title">Best Practice Paper Nominee</span>
+                        <span class="kv-sub">SEFI 2025</span>
+                    </div>
+                    <span class="kv-right">2025</span>
+                </li>
+                <li>
+                    <div class="kv-main">
+                        <span class="kv-title">IT University of Copenhagen Research Award Nominee</span>
+                        <span class="kv-sub">For SnakModel, an open-source Danish LLM</span>
+                    </div>
+                    <span class="kv-right">2025</span>
+                </li>
+                <li>
+                    <div class="kv-main">
+                        <span class="kv-title">Outstanding Paper Award</span>
+                        <span class="kv-sub">1,000 USD (&approx; 920 EUR) &mdash; ML Evaluation Standards Workshop at ICLR 2022</span>
+                    </div>
+                    <span class="kv-right">2022</span>
+                </li>
+            </ul>
+        </section>
+        </div>
+
+        <!-- Invited Talks Tab -->
+        <div class="tab-panel" role="tabpanel" id="panel-talks" aria-labelledby="tab-talks" hidden>
+        <section id="talks" aria-labelledby="talks-heading">
+            <h2 id="talks-heading">Invited Talks</h2>
+            <ul class="kv-list">
+                <li><span class="kv-title">Bocconi University</span><span class="kv-right">Dec. 2026 &middot; Milan, IT</span></li>
+                <li><span class="kv-title">CAALLM Workshop</span><span class="kv-right">Aug. 2026 &middot; Copenhagen, DK</span></li>
+                <li><span class="kv-title">CLASP Seminar</span><span class="kv-right">May 2026 &middot; Gothenburg, SE</span></li>
+                <li><span class="kv-title">DIKU Bits</span><span class="kv-right">Mar. 2026 &middot; Copenhagen, DK</span></li>
+                <li><span class="kv-title">CST Workshop</span><span class="kv-right">Nov. 2025 &middot; Copenhagen, DK</span></li>
+                <li><span class="kv-title">University of Southern Denmark</span><span class="kv-right">Jul. 2025 &middot; Odense, DK</span></li>
+                <li><span class="kv-title">AI and Labor Market (AI&amp;LM) Workshop</span><span class="kv-right">Apr. 2025 &middot; Ghent, BE</span></li>
+                <li><span class="kv-title">University of Amsterdam</span><span class="kv-right">Dec. 2024 &middot; Amsterdam, NL</span></li>
+                <li><span class="kv-title">AI for the People Conference</span><span class="kv-right">Nov. 2024 &middot; Aalborg, DK</span></li>
+                <li><span class="kv-title">AAU NLP Symposium</span><span class="kv-right">Nov. 2024 &middot; Copenhagen, DK</span></li>
+                <li><span class="kv-title">AI &times; Education Network</span><span class="kv-right">Oct. 2024 &middot; Aalborg, DK</span></li>
+                <li><span class="kv-title">NLP Workshop on Linguistic Variation</span><span class="kv-right">Oct. 2023 &middot; Copenhagen, DK</span></li>
+                <li><span class="kv-title">WING Group</span><span class="kv-right">Feb. 2023 &middot; Singapore, SG</span></li>
+                <li><span class="kv-title">GroNLP Group</span><span class="kv-right">Oct. 2022 &middot; Groningen, NL</span></li>
+            </ul>
+        </section>
+        </div>
+
+        <!-- Teaching & Supervision Tab -->
+        <div class="tab-panel" role="tabpanel" id="panel-teaching" aria-labelledby="tab-teaching" hidden>
+        <section id="teaching" aria-labelledby="teaching-heading">
+            <h2 id="teaching-heading">Teaching &amp; Supervision</h2>
+
+            <h3 class="subhead">Teaching</h3>
+            <ul class="kv-list">
+                <li><span><span class="kv-title">(NDAK24002U) Deep Learning</span>, Lecturer</span><span class="kv-right">2027</span></li>
+                <li><span><span class="kv-title">(DAKI5) Natural Language Processing</span>, Guest Lecturer</span><span class="kv-right">2025</span></li>
+                <li><span><span class="kv-title">(DSNSWCB513) Machine Intelligence</span>, Guest Lecturer</span><span class="kv-right">2024</span></li>
+                <li><span><span class="kv-title">(DAT9) Semester Project</span>, Supervisor</span><span class="kv-right">2024, 2025</span></li>
+                <li><span><span class="kv-title">(KSANLPD1KU) Advanced NLP</span>, Guest Lecturer</span><span class="kv-right">2024</span></li>
+                <li><span><span class="kv-title">(KSSEDAS1KU) Seminars in Data Science</span>, Guest Lecturer</span><span class="kv-right">2022, 2023</span></li>
+                <li><span><span class="kv-title">(BSSEYEP1KU) Intro to NLP and DL</span>, Senior TA &amp; Lecturer</span><span class="kv-right">2021, 2022</span></li>
+                <li><span><span class="kv-title">(Ph.D. Course) NLP Research Dissemination</span>, Co-Organizer</span><span class="kv-right">2021</span></li>
+                <li><span><span class="kv-title">(SOMINDW07) Machine Learning</span>, Head Teaching Assistant</span><span class="kv-right">2019, 2020</span></li>
+                <li><span><span class="kv-title">(LIX016M05) Learning from Data</span>, Head Teaching Assistant</span><span class="kv-right">2019</span></li>
+                <li><span><span class="kv-title">(LIX017B05) Social Media</span>, Teaching Assistant</span><span class="kv-right">2019</span></li>
+            </ul>
+
+            <h3 class="subhead">Ph.D. Supervision</h3>
+            <ul class="kv-list">
+                <li><span>R. Aavang &mdash; <em>Information Extraction</em> (Co-supervisor)</span><span class="kv-right">2027</span></li>
+                <li><span>N. Musazade &mdash; <em>Entity Linking</em> (Ph.D. visitor)</span><span class="kv-right">2025</span></li>
+            </ul>
+
+            <h3 class="subhead">Master &amp; Bachelor Supervision</h3>
+            <ul class="kv-list">
+                <li><span>N. Colm Coff, R. D&uuml;beck Kristensen, T. D&uuml;beck Kristensen &mdash; <em>Machine Translation and Poetry</em> (M.Sc.)</span><span class="kv-right">2026</span></li>
+                <li><span>Y. Yang &mdash; <em>Guardrails and AI Agents</em> (B.Sc.)</span><span class="kv-right">2026</span></li>
+                <li><span>E. Norvin, N. Reece, R. Birkmose &mdash; <em>Efficient Methods and Optimization</em> (M.Sc. &amp; B.Sc.)</span><span class="kv-right">2025</span></li>
+                <li><span>T. Nguyen &mdash; <em>Information Extraction</em> (B.Sc.)</span><span class="kv-right">2023</span></li>
+                <li><span>S. Pasham, P. das Neves Rodrigues Mateus Crist&oacute;v&atilde;o &mdash; <em>Entity Linking</em> (M.Sc.)</span><span class="kv-right">2022</span></li>
+                <li><span>A. S. Barwig &mdash; <em>Open Information Extraction</em> (B.Sc.)</span><span class="kv-right">2022</span></li>
+                <li><span>P. das Neves Rodrigues Mateus Crist&oacute;v&atilde;o &mdash; <em>Entity Linking</em> (B.Sc.)</span><span class="kv-right">2021</span></li>
+            </ul>
+        </section>
+        </div>
+
+        <!-- Service Tab -->
+        <div class="tab-panel" role="tabpanel" id="panel-service" aria-labelledby="tab-service" hidden>
+        <section id="service" aria-labelledby="service-heading">
+            <h2 id="service-heading">Service</h2>
+
+            <h3 class="subhead">Academic Service</h3>
+            <ul class="kv-list">
+                <li><span><span class="kv-title">Grant Reviewer</span> &mdash; AAPG General Call (2&times;), ANR (&plusmn;&euro;600K)</span><span class="kv-right">2025, 2026</span></li>
+                <li><span><span class="kv-title">Journal Reviewer</span> &mdash; PNAS (1&times;)</span><span class="kv-right">2026</span></li>
+                <li><span><span class="kv-title">Conference Area Chair</span> &mdash; ACL (1&times;), NAACL (1&times;), EMNLP (1&times;)</span><span class="kv-right">2025&ndash;</span></li>
+                <li><span><span class="kv-title">Conference Reviewer</span> &mdash; ARR (30+&times;), ICLR (2&times;), NeurIPS (3&times;)</span><span class="kv-right">2021&ndash;</span></li>
+            </ul>
+
+            <h3 class="subhead">Organizational Roles</h3>
+            <ul class="kv-list">
+                <li><span><span class="kv-title">EMNLP</span> &mdash; Workflow (AI Review) Chair</span><span class="kv-right">2026</span></li>
+                <li><span><span class="kv-title">CPH NLP Symposium</span> &mdash; Program Chair</span><span class="kv-right">2026</span></li>
+                <li><span><span class="kv-title">NoDaLiDa</span> &mdash; Social Media Chair</span><span class="kv-right">2025</span></li>
+                <li><span><span class="kv-title">EACL SRW</span> &mdash; Program Chair</span><span class="kv-right">2024</span></li>
+            </ul>
+        </section>
+        </div>
+
+        <!-- Background Tab -->
+        <div class="tab-panel" role="tabpanel" id="panel-background" aria-labelledby="tab-background" hidden>
+        <section id="background" aria-labelledby="background-heading">
+            <h2 id="background-heading">Background</h2>
+
+            <h3 class="subhead">Experience &amp; Research Visits</h3>
+            <ul class="kv-list">
+                <li>
+                    <div class="kv-main">
+                        <span class="kv-title">University of Copenhagen &amp; Pioneer Centre for AI</span>
+                        <span class="kv-sub">Postdoctoral Researcher &middot; with Prof. Desmond Elliott &amp; Prof. Ali Basirat</span>
+                    </div>
+                    <span class="kv-right">Dec. 2025 &ndash; Present</span>
+                </li>
+                <li>
+                    <div class="kv-main">
+                        <span class="kv-title">Aalborg University</span>
+                        <span class="kv-sub">Postdoctoral Researcher &middot; with Prof. Johannes Bjerva &amp; Prof. Euan D. Lindsay</span>
+                    </div>
+                    <span class="kv-right">Mar. 2024 &ndash; Nov. 2025</span>
+                </li>
+                <li>
+                    <div class="kv-main">
+                        <span class="kv-title">EPFL (Swiss Federal Institute of Technology Lausanne)</span>
+                        <span class="kv-sub">Ph.D. Research Visitor &middot; with Dr. Syrielle Montariol and Prof. Antoine Bosselut</span>
+                    </div>
+                    <span class="kv-right">Oct. &ndash; Nov. 2023</span>
+                </li>
+                <li>
+                    <div class="kv-main">
+                        <span class="kv-title">National University of Singapore</span>
+                        <span class="kv-sub">Ph.D. Research Visitor &middot; with Prof. Min-Yen Kan</span>
+                    </div>
+                    <span class="kv-right">Feb. &ndash; Jul. 2023</span>
+                </li>
+                <li>
+                    <div class="kv-main">
+                        <span class="kv-title">NEC Laboratories Europe</span>
+                        <span class="kv-sub">Ph.D. Research Intern &middot; Heidelberg, Germany</span>
+                    </div>
+                    <span class="kv-right">Sep. &ndash; Dec. 2022</span>
+                </li>
+                <li>
+                    <div class="kv-main">
+                        <span class="kv-title">Dataprovider.com</span>
+                        <span class="kv-sub">Data Engineer &middot; Groningen, Netherlands</span>
+                    </div>
+                    <span class="kv-right">Aug. 2019 &ndash; Aug. 2020</span>
+                </li>
+            </ul>
+
+            <h3 class="subhead">Education</h3>
+            <ul class="kv-list">
+                <li>
+                    <div class="kv-main">
+                        <span class="kv-title">Ph.D. Computer Science</span>
+                        <span class="kv-sub">IT University of Copenhagen (Affiliated: Pioneer Centre for AI &amp; LMU Munich) &middot; with Prof. Barbara Plank &amp; Prof. Rob van der Goot</span>
+                    </div>
+                    <span class="kv-right">2020 &ndash; 2024</span>
+                </li>
+                <li>
+                    <div class="kv-main">
+                        <span class="kv-title">M.Sc. Information Science</span>
+                        <span class="kv-sub">University of Groningen</span>
+                    </div>
+                    <span class="kv-right">2018 &ndash; 2020</span>
+                </li>
+                <li>
+                    <div class="kv-main">
+                        <span class="kv-title">B.Sc. Information Science</span>
+                        <span class="kv-sub">University of Groningen</span>
+                    </div>
+                    <span class="kv-right">2015 &ndash; 2018</span>
+                </li>
+            </ul>
+        </section>
+        </div>
     </main>
 
-    <footer class="mono">
-        <span>Mike Zhang — Copenhagen</span>
-        <span class="updated" hidden>Last updated <time id="updated"></time></span>
+    <footer>
+        <span>Mike Zhang &middot; Copenhagen, Denmark</span>
+        <span id="updated-wrap" hidden>Updated <time id="updated"></time></span>
     </footer>
-
 </div>
 
 <script type="application/ld+json">
@@ -623,6 +991,7 @@
   ],
   "sameAs": [
     "https://scholar.google.nl/citations?user=Zw6i1v0AAAAJ&hl=en",
+    "https://orcid.org/0000-0003-1218-5201",
     "https://github.com/jjzha",
     "https://linkedin.com/in/jjzha/",
     "https://hf.co/jjzha"
@@ -631,95 +1000,988 @@
 </script>
 
 <script>
-    /* Theme toggle */
+    var PUBLICATIONS = [
+        /* 2026 */
+        {
+            key: 'zhang-2026-croco',
+            year: 2026,
+            title: 'CroCo: Cross-Lingual Contrastive Preference Tuning on Self-Generations',
+            authors: ['Mike Zhang', 'Ali Basirat', 'Desmond Elliott'],
+            venue: 'EMNLP Findings 2026',
+            url: 'https://aclanthology.org/2026.findings-emnlp.1369/',
+            linkLabel: 'ACL Anthology',
+            topics: ['multilingual'],
+            selected: true
+        },
+        {
+            key: 'zhang-2026-follow',
+            year: 2026,
+            title: 'Follow the Path: Reasoning over Knowledge Graph Paths to Improve Large Language Model Factuality',
+            authors: ['Mike Zhang', 'Johannes Bjerva', 'Russa Biswas'],
+            venue: 'ACL Findings 2026',
+            url: 'https://aclanthology.org/2026.findings-acl.561/',
+            linkLabel: 'ACL Anthology',
+            topics: ['evaluation'],
+            selected: true
+        },
+        {
+            key: 'ortiz-suarez-2026-commonlid',
+            year: 2026,
+            title: 'CommonLID: Re-evaluating State-of-the-Art Language Identification Performance on Web Data',
+            authors: [
+                'Pedro Ortiz Suarez', 'Laurie Burchell', 'Catherine Arnett', 'Rafael Mosquera-G\u00f3mez',
+                'Sara Hincapi\u00e9 Monsalve', 'Thom Vaughan', 'Damian Stewart', 'Malte Ostendorff',
+                'Idris Abdulmumin', 'Vukosi Marivate', 'Shamsuddeen Hassan Muhammad', 'Atnafu Lambebo Tonja',
+                'Hend Al-Khalifa', 'Nadia Ghezaiel Hammouda', 'Verrah Akinyi Otiende', 'Tack Hwa Wong',
+                'Jakhongir Saydaliev', 'Melika Nobakhtian', 'Muhammad Ravi Shulthan Habibi', 'Chalamalasetti Kranti',
+                'Carol Muchemi', 'Khang Nguyen', 'Faisal Muhammad Adam', 'Luis Frentzen Salim',
+                'Reem Alqifari', 'Cynthia Amol', 'Joseph Marvin Imperial', 'Ilker Kesen',
+                'Ahmad Mustafid', 'Pavel Stepachev', 'Leshem Choshen', 'David Anugraha',
+                'Hamada Nayel', 'Seid Muhie Yimam', 'Vallerie Alexandra Putra', 'My Chiffon Nguyen',
+                'Azmine Toushik Wasi', 'Gouthami Vadithya', 'Rob van der Goot', 'Lanwenn ar C\u2019horr',
+                'Karan Dua', 'Andrew Yates', 'Mithil Bangera', 'Yeshil Bangera',
+                'Hitesh Laxmichand Patel', 'Shu Okabe', 'Fenal Ashokbhai Ilasariya', 'Dmitry Gaynullin',
+                'Genta Indra Winata', 'Yiyuan Li', 'Juan Pablo Mart\u00ednez', 'Amit Agarwal',
+                'Ikhlasul Akmal Hanif', 'Raia Abu Ahmad', 'Esther Adenuga', 'Filbert Aurelian Tjiaranata',
+                'Weerayut Buaphet', 'Michael Anugraha', 'Sowmya Vajjala', 'Benjamin L. Rice',
+                'Azril Hafizi Amirudin', 'Jesujoba O. Alabi', 'Srikant Panda', 'Yassine Toughrai',
+                'Bruhan Kyomuhendo', 'Daniel Ruffinelli', 'Akshata A.', 'Manuel Goul\u00e3o',
+                'Ej Zhou', 'Ingrid Gabriela Franco Ramirez', 'Cristina Aggazzotti', 'Konstantin Dobler',
+                'Jun Kevin', 'Quentin Pag\u00e8s', 'Nicholas Andrews', 'Nuhu Ibrahim',
+                'Mattes Ruckdeschel', 'Amr Keleg', 'Mike Zhang', 'Casper Muziri',
+                'Saron Samuel', 'Sotaro Takeshita', 'Kun Kerdthaisong', 'Luca Foppiano',
+                'Rasul Dent', 'Tommaso Green', 'Ahmad Mustapha Wali', 'Kamohelo Makaaka',
+                'Vicky Feliren', 'Inshirah Idris', 'Hande Celikkanat', 'Abdulhamid Abubakar',
+                'Jean Maillard', 'Beno\u00eet Sagot', 'Thibault Cl\u00e9rice', 'Kenton Murray',
+                'Sarah K. K. Luger'
+            ],
+            venue: 'ACL 2026',
+            url: 'https://aclanthology.org/2026.acl-long.1527/',
+            linkLabel: 'ACL Anthology',
+            topics: ['multilingual', 'evaluation'],
+            selected: true
+        },
+        {
+            key: 'aavang-2026-kpi-calls',
+            year: 2026,
+            title: 'Effective Performance Measurement: Challenges and Opportunities in KPI Extraction from Earnings Calls',
+            authors: ['Rasmus T. Aavang', 'Rasmus Tjalk-B\u00f8ggild', 'Alexandre Iolov', 'Giovanni Rizzi', 'Mike Zhang', 'Johannes Bjerva'],
+            venue: 'ACL 2026 Industry Track',
+            url: 'https://aclanthology.org/2026.acl-industry.100/',
+            linkLabel: 'ACL Anthology',
+            topics: ['ie']
+        },
+        {
+            key: 'hle-2026-nature',
+            year: 2026,
+            title: 'A benchmark of expert-level academic questions to assess AI capabilities (Humanity\u2019s Last Exam)',
+            authors: ['Long Phan', 'Alice Gatti', 'Ziwen Han', 'Mike Zhang'],
+            consortium: 'HLE Consortium',
+            venue: 'Nature 649 (8099), 1139\u20131146',
+            url: 'https://doi.org/10.1038/s41586-025-09962-4',
+            linkLabel: 'Nature',
+            bibType: 'article',
+            topics: ['evaluation'],
+            selected: true
+        },
+        {
+            key: 'salazar-2026-kaleidoscope',
+            year: 2026,
+            title: 'Kaleidoscope: In-language Exams for Massively Multilingual Vision Evaluation',
+            authors: [
+                'Israfel Salazar', 'Manuel Fern\u00e1ndez Burda', 'Shayekh Bin Islam', 'Arshia Soltani Moakhar',
+                'Shivalika Singh', 'Fabian Farestam', 'Angelika Romanou', 'Danylo Boiko',
+                'Dipika Khullar', 'Mike Zhang', 'Dominik Krzemi\u0144ski', 'Jekaterina Novikova',
+                'Lu\u00edsa Shimabucoro', 'Joseph Marvin Imperial', 'Rishabh Maheshwary', 'Sharad Duwal',
+                'Alfonso Amayuelas', 'Swati Rajwal', 'Jebish Purbey', 'Ahmed Ruby',
+                'Nicholas Popovi\u010d', 'Marek Suppa', 'Azmine Toushik Wasi', 'Ram Mohan Rao Kadiyala',
+                'Olga Tsymboi', 'Maksim Kostritsya', 'Bardia Soltani Moakhar', 'Gabriel da Costa Merlin',
+                'Ot\u00e1vio Ferracioli Coletti', 'Maral Jabbari Shiviari', 'MohammadAmin Farahani Fard', 'Silvia Fernandez',
+                'Mar\u00eda Grandury', 'Dmitry Abulkhanov', 'Drishti Sharma', 'Andre Guarnier De Mitri',
+                'Leticia Bossatto Marchezi', 'Setayesh Heydari', 'Johan Obando-Ceron', 'Nazar Kohut',
+                'Beyza Ermis', 'Desmond Elliott', 'Enzo Ferrante', 'Sara Hooker',
+                'Marzieh Fadaee'
+            ],
+            venue: 'ICLR 2026',
+            url: 'https://openreview.net/forum?id=zCYXhSy9UH',
+            linkLabel: 'OpenReview',
+            topics: ['multilingual', 'evaluation'],
+            selected: true
+        },
+        {
+            key: 'delange-2026-workrb',
+            year: 2026,
+            title: 'WorkRB: A Community-Driven Evaluation Framework for AI in the Work Domain',
+            authors: [
+                'Matthias De Lange', 'Warre Veys', 'Federico Retyk', 'Daniel Deniz',
+                'Warren Jouanneau', 'Mike Zhang', 'Aleksander Bielinski', 'Emma Jouffroy',
+                'Nicole Clobes', 'Nina Baranowska', 'David Graus', 'Marc Palyart',
+                'Rabih Zbib', 'Dimitra Gkatzia', 'Thomas Demeester', 'Tijl De Bie',
+                'Toine Bogers', 'Jens-Joris Decorte', 'Jeroen Van Hautte'
+            ],
+            venue: 'RecSys 2026',
+            url: 'https://doi.org/10.1145/3773078.3831737',
+            linkLabel: 'ACM DL',
+            topics: ['job-market', 'evaluation']
+        },
+        {
+            key: 'zhang-2026-sefl',
+            year: 2026,
+            title: 'SEFL: A Framework for Generating Synthetic Educational Assignment Feedback with LLM Agents',
+            authors: ['Mike Zhang', 'Amalie Pernille Dilling', 'L\u00e9on Gondelman', 'Niels Erik Ruan Lyngdorf', 'Euan D. Lindsay', 'Johannes Bjerva'],
+            venue: 'LREC 2026',
+            url: 'https://aclanthology.org/2026.lrec-1.811/',
+            linkLabel: 'ACL Anthology',
+            topics: ['education']
+        },
+        {
+            key: 'aavang-2026-hifikpi',
+            year: 2026,
+            title: 'HiFi-KPI: A Dataset for Hierarchical KPI Extraction from Earnings Filings',
+            authors: ['Rasmus Aavang', 'Giovanni Rizzi', 'Rasmus B\u00f8ggild', 'Alexandre Iolov', 'Mike Zhang', 'Johannes Bjerva'],
+            venue: 'LREC 2026',
+            url: 'https://aclanthology.org/2026.lrec-1.30/',
+            linkLabel: 'ACL Anthology',
+            topics: ['ie']
+        },
+        {
+            key: 'musazade-2026-uniskill',
+            year: 2026,
+            title: 'UniSkill: A Dataset for Matching University Curricula to Professional Competencies',
+            authors: ['Nurlan Musazade', 'J\u00f3zsef Mezei', 'Mike Zhang'],
+            venue: 'LREC 2026',
+            url: 'https://aclanthology.org/2026.lrec-1.31/',
+            linkLabel: 'ACL Anthology',
+            topics: ['education', 'job-market']
+        },
+        {
+            key: 'bassignana-2026-ses',
+            year: 2026,
+            title: 'Do Large Language Models Adapt to Language Variation across Socioeconomic Status?',
+            authors: ['Elisa Bassignana', 'Mike Zhang', 'Dirk Hovy', 'Amanda Cercas Curry'],
+            venue: 'VarDial 2026',
+            url: 'https://aclanthology.org/2026.vardial-1.26/',
+            linkLabel: 'ACL Anthology',
+            topics: ['evaluation']
+        },
+        {
+            key: 'enevoldsen-2026-gsm',
+            year: 2026,
+            title: 'Multilingual GSM-Symbolic: What determines capability transfer across languages?',
+            authors: [
+                'Kenneth Enevoldsen', 'Riley Herchert', 'Sofie Mosegaard', 'Dan Saattrup Smart',
+                'Simon Enni', 'Isaac Chung', 'Sofie Bruun', 'Ayush Sunil Munot',
+                'Max M\u00fcller-Eberstein', 'Adnan El-Assadi', 'Elisa Bassignana', 'Gianluca Barmina',
+                'Hafsteinn Einarsson', 'Iben Nyholm Debess', 'Linda Freienthal', 'Lukas Galke Poech',
+                'Mike Zhang', 'Nicolas Legrand', 'Vladimir Salnikov', 'Yevhen Kostiuk',
+                'Zafar Hussain', 'Sagandeep Kaur', 'Agnes Toftg\u00e5rd', 'Marie Mattson',
+                'Kristoffer Nielbo'
+            ],
+            venue: 'arXiv:2610.03367',
+            url: 'https://arxiv.org/abs/2610.03367',
+            linkLabel: 'arXiv',
+            bibType: 'misc',
+            topics: ['multilingual', 'evaluation']
+        },
+        {
+            key: 'nguyen-2026-culturalriddles',
+            year: 2026,
+            title: 'CulturalRiddles: A Multicultural Benchmark of Riddles',
+            authors: ['My Chiffon Nguyen', 'Tianyi Hu', 'Vinod Anbalagan', 'Henry Gagnier', 'Pouya Sadeghi', 'Mike Zhang'],
+            consortium: '170+ contributors',
+            venue: 'arXiv:2610.29968',
+            url: 'https://arxiv.org/abs/2610.29968',
+            linkLabel: 'arXiv',
+            bibType: 'misc',
+            topics: ['multilingual', 'evaluation']
+        },
+        {
+            key: 'zouhar-2026-ltb',
+            year: 2026,
+            title: 'Last Translation Benchmark',
+            authors: ['Vil\u00e9m Zouhar', 'Niyati Bafna', 'Mukund Choudhary', 'Maike Z\u00fcfle', 'Sara Rajaee', 'Mike Zhang'],
+            consortium: '300+ contributors',
+            venue: 'arXiv:2609.04173',
+            url: 'https://arxiv.org/abs/2609.04173',
+            linkLabel: 'arXiv',
+            bibType: 'misc',
+            topics: ['multilingual', 'evaluation']
+        },
+
+        /* 2025 */
+        {
+            key: 'romanou-2025-include',
+            year: 2025,
+            title: 'INCLUDE: Evaluating Multilingual Language Understanding with Regional Knowledge',
+            authors: [
+                'Angelika Romanou', 'Negar Foroutan', 'Anna Sotnikova', 'Zeming Chen',
+                'Sree Harsha Nelaturu', 'Shivalika Singh', 'Rishabh Maheshwary', 'Micol Altomare',
+                'Mohamed A. Haggag', 'Snegha A', 'Alfonso Amayuelas', 'Azril Hafizi Amirudin',
+                'Viraat Aryabumi', 'Danylo Boiko', 'Michael Chang', 'Jenny Chim',
+                'Gal Cohen', 'Aditya Kumar Dalmia', 'Abraham Diress', 'Sharad Duwal',
+                'Daniil Dzenhaliou', 'Daniel Fernando Erazo Florez', 'Fabian Farestam', 'Joseph Marvin Imperial',
+                'Shayekh Bin Islam', 'Perttu Isotalo', 'Maral Jabbarishiviari', 'B\u00f6rje F. Karlsson',
+                'Eldar Khalilov', 'Christopher Klamm', 'Fajri Koto', 'Dominik Krzemi\u0144ski',
+                'Gabriel Adriano de Melo', 'Syrielle Montariol', 'Yiyang Nan', 'Joel Niklaus',
+                'Jekaterina Novikova', 'Johan Samir Obando Ceron', 'Debjit Paul', 'Esther Ploeger',
+                'Jebish Purbey', 'Swati Rajwal', 'Selvan Sunitha Ravi', 'Sara Rydell',
+                'Roshan Santhosh', 'Drishti Sharma', 'Marjana Prifti Skenduli', 'Arshia Soltani Moakhar',
+                'Bardia Soltani Moakhar', 'Ran Tamir', 'Ayush Kumar Tarun', 'Azmine Toushik Wasi',
+                'Thenuka Ovin Weerasinghe', 'Serhan Yilmaz', 'Mike Zhang', 'Imanol Schlag',
+                'Marzieh Fadaee', 'Sara Hooker', 'Antoine Bosselut'
+            ],
+            venue: 'ICLR 2025',
+            note: 'Spotlight',
+            url: 'https://openreview.net/forum?id=k3gCieTXeY',
+            linkLabel: 'OpenReview',
+            topics: ['multilingual', 'evaluation'],
+            selected: true
+        },
+        {
+            key: 'vayani-2025-all-languages',
+            year: 2025,
+            title: 'All Languages Matter: Evaluating LMMs on Culturally Diverse 100 Languages',
+            authors: [
+                'Ashmal Vayani', 'Dinura Dissanayake', 'Hasindri Watawana', 'Noor Ahsan',
+                'Nevasini Sasikumar', 'Omkar Thawakar', 'Henok Biadglign Ademtew', 'Yahya Hmaiti',
+                'Amandeep Kumar', 'Kartik Kuckreja', 'Mykola Maslych', 'Wafa Al Ghallabi',
+                'Mihail Mihaylov', 'Chao Qin', 'Abdelrahman M. Shaker', 'Mike Zhang',
+                'Mahardika Krisna Ihsani', 'Amiel Esplana', 'Monil Gokani', 'Shachar Mirkin',
+                'Harsh Singh', 'Ashay Srivastava', 'Endre Hamerlik', 'Fathinah Asma Izzati',
+                'Fadillah Adamsyah Maani', 'Sebastian Cavada', 'Jenny Chim', 'Rohit Gupta',
+                'Sanjay Manjunath', 'Kamila Zhumakhanova', 'Feno Heriniaina Rabevohitra', 'Azril Hafizi Amirudin',
+                'Muhammad Ridzuan', 'Daniya Najiha Abdul Kareem', 'Ketan More', 'Kunyang Li',
+                'Pramesh Shakya', 'Muhammad Saad', 'Amirpouya Ghasemaghaei', 'Amirbek Djanibekov',
+                'Dilshod Azizov', 'Branislava Jankovic', 'Naman Bhatia', 'Alvaro Cabrera',
+                'Johan Obando-Ceron', 'Olympiah Otieno', 'Fabian Farestam', 'Muztoba Rabbani',
+                'Sanoojan Baliah', 'Santosh Sanjeev', 'Abduragim Shtanchaev', 'Maheen Fatima',
+                'Thao Nguyen', 'Amrin Kareem', 'Toluwani Aremu', 'Nathan Xavier',
+                'Amit Bhatkal', 'Hawau Olamide Toyin', 'Aman Chadha', 'Hisham Cholakkal',
+                'Rao Muhammad Anwer', 'Michael Felsberg', 'Jorma Laaksonen', 'Thamar Solorio',
+                'Monojit Choudhury', 'Ivan Laptev', 'Mubarak Shah', 'Salman H. Khan',
+                'Fahad Shahbaz Khan'
+            ],
+            venue: 'CVPR 2025',
+            note: 'Highlight',
+            url: 'https://doi.org/10.1109/CVPR52734.2025.01822',
+            linkLabel: 'IEEE / CVPR',
+            topics: ['multilingual', 'evaluation']
+        },
+        {
+            key: 'mitchell-2025-shades',
+            year: 2025,
+            title: 'SHADES: Towards a Multilingual Assessment of Stereotypes in Large Language Models',
+            authors: [
+                'Margaret Mitchell', 'Hamdan Al-Ali', 'Giuseppe Attanasio', 'Ioana Baldini',
+                'Miruna Clinciu', 'Jordan Clive', 'Pieter Delobelle', 'Manan Dey',
+                'Kaustubh Dhole', 'Timm Dill', 'Amirbek Djanibekov', 'Tair Djanibekov',
+                'Jad Doughman', 'Ritam Dutt', 'Jessica Zosa Forde', 'Jay Gala',
+                'Avijit Ghosh', 'Sil Hamilton', 'Carolin Holtermann', 'Jerry Huang',
+                'Lucie-Aim\u00e9e Kaffee', 'Janavi Kasera', 'Tanmay Laud', 'Anne Lauscher',
+                'Roberto Luis L\u00f3pez', 'Jonibek Mansurov', 'Maraim Masoud', 'Sagnik Mukherjee',
+                'Nurdaulet Mukhituly', 'Nikita Nangia', 'Shangrui Nie', 'Anaelia Ovalle',
+                'Giada Pistilli', 'Esther Ploeger', 'Jeremy Qin', 'Dragomir Radev',
+                'Vipul Raheja', 'Beatrice Savoldi', 'Shanya Sharma', 'Xudong Shen',
+                'Karolina Sta\u0144czak', 'Arjun Subramonian', 'Kaiser Sun', 'Eliza Szczechla',
+                'Tiago Timponi Torrent', 'Deepak Tunuguntla', 'Emilio Villa-Cueva', 'Marcelo Viridiano',
+                'Oskar van der Wal', 'Adina Yakefu', 'Kayo Yin', 'Mike Zhang',
+                'Sydney Zink', 'Aur\u00e9lie N\u00e9v\u00e9ol', 'Zeerak Talat'
+            ],
+            venue: 'NAACL 2025',
+            url: 'https://aclanthology.org/2025.naacl-long.600/',
+            linkLabel: 'ACL Anthology',
+            topics: ['multilingual', 'evaluation']
+        },
+        {
+            key: 'falk-2025-hackathons',
+            year: 2025,
+            title: 'How Do Hackathons Foster Creativity? Towards Automated Evaluation of Creativity at Scale',
+            authors: ['Jeanette Falk', 'Yiyi Chen', 'Janet Rafner', 'Mike Zhang', 'Johannes Bjerva', 'Alexander Nolte'],
+            venue: 'CHI 2025',
+            url: 'https://doi.org/10.1145/3706598.3713447',
+            linkLabel: 'ACM DL',
+            topics: ['education', 'evaluation']
+        },
+        {
+            key: 'zhang-2025-snakmodel',
+            year: 2025,
+            title: 'SnakModel: Lessons Learned from Training an Open Danish Large Language Model',
+            authors: ['Mike Zhang*', 'Max M\u00fcller-Eberstein*', 'Elisa Bassignana', 'Rob van der Goot'],
+            venue: 'NoDaLiDa / Baltic-HLT 2025',
+            note: 'ITU Research Award Nominee',
+            url: 'https://aclanthology.org/2025.nodalida-1.80/',
+            linkLabel: 'ACL Anthology',
+            topics: ['multilingual'],
+            selected: true
+        },
+        {
+            key: 'vandergoot-2025-morsed',
+            year: 2025,
+            title: 'MorSeD: Morphological Segmentation of Danish and its Effect on Language Modeling',
+            authors: ['Rob van der Goot', 'Anette Jensen', 'Emil Allerslev Schledermann', 'Mikkel Wildner Kildeberg', 'Nicolaj Larsen', 'Mike Zhang', 'Elisa Bassignana'],
+            venue: 'NoDaLiDa / Baltic-HLT 2025',
+            url: 'https://aclanthology.org/2025.nodalida-1.23/',
+            linkLabel: 'ACL Anthology',
+            topics: ['multilingual']
+        },
+        {
+            key: 'dou-2025-sailor2',
+            year: 2025,
+            title: 'Sailor2: Sailing in South-East Asia with Inclusive Multilingual LLMs',
+            authors: [
+                'Longxu Dou*', 'Qian Liu*', 'Fan Zhou*', 'Changyu Chen*',
+                'Zili Wang', 'Ziqi Jin', 'Zichen Liu', 'Tongyao Zhu',
+                'Cunxiao Du', 'Penghui Yang', 'Haonan Wang', 'Jiaheng Liu',
+                'Yongchi Zhao', 'Xiachong Feng', 'Xin Mao', 'Man Tsung Yeung',
+                'Kunat Pipatanakul', 'Fajri Koto', 'Min Si Thu', 'Hynek Kydl\u00ed\u010dek',
+                'Zeyi Liu', 'Qunshu Lin', 'Sittipong Sripaisarnmongkol', 'Kridtaphad Sae-Khow',
+                'Nirattisai Thongchim', 'Taechawat Konkaew', 'Narong Borijindargoon', 'Anh Dao',
+                'Matichon Maneegard', 'Phakphum Artkaew', 'Zheng-Xin Yong', 'Quan Nguyen',
+                'Wannaphong Phatthiyaphaibun', 'Hoang H. Tran', 'Mike Zhang', 'Shiqi Chen',
+                'Tianyu Pang', 'Chao Du', 'Xinyi Wan', 'Wei Lu',
+                'Min Lin'
+            ],
+            venue: 'arXiv:2502.12982',
+            url: 'https://arxiv.org/abs/2502.12982',
+            linkLabel: 'arXiv',
+            bibType: 'misc',
+            topics: ['multilingual']
+        },
+        {
+            key: 'lindsay-2025-responsible',
+            year: 2025,
+            title: 'The Responsible Development of Automated Student Feedback with Generative AI',
+            authors: ['Euan Lindsay', 'Mike Zhang', 'Aditya Johri', 'Johannes Bjerva'],
+            venue: 'IEEE EDUCON 2025',
+            url: 'https://doi.org/10.1109/EDUCON62633.2025.11016572',
+            linkLabel: 'IEEE Xplore',
+            topics: ['education']
+        },
+        {
+            key: 'zhang-2025-scaling-course',
+            year: 2025,
+            title: 'Scaling Course Evaluations with Large Language Models: Semester-level Digestible Student Feedback for Program Leaders',
+            authors: ['Mike Zhang', 'Euan D. Lindsay', 'Maj-Britt Quitzau', 'Johannes Bjerva'],
+            venue: 'SEFI 2025',
+            note: 'Best Practice Paper Nominee',
+            url: 'https://doi.org/10.5281/zenodo.17631533',
+            linkLabel: 'Zenodo / SEFI',
+            topics: ['education']
+        },
+        {
+            key: 'birkmose-2025-homeassistant',
+            year: 2025,
+            title: 'On-Device LLMs for Home Assistant: Dual Role in Intent Detection and Response Generation',
+            authors: ['Rune Birkmose', 'Nathan M\u00f8rkeberg Reece', 'Esben Hofstedt Norvin', 'Johannes Bjerva', 'Mike Zhang'],
+            venue: 'WNUT 2025',
+            url: 'https://aclanthology.org/2025.wnut-1.7/',
+            linkLabel: 'ACL Anthology',
+            topics: ['ie']
+        },
+        {
+            key: 'muller-eberstein-2025-dakultur',
+            year: 2025,
+            title: 'DaKultur: Evaluating the Cultural Awareness of Language Models for Danish with Native Speakers',
+            authors: ['Max M\u00fcller-Eberstein*', 'Mike Zhang*', 'Elisa Bassignana', 'Peter Trolle', 'Rob van der Goot'],
+            venue: 'C3NLP 2025',
+            url: 'https://aclanthology.org/2025.c3nlp-1.5/',
+            linkLabel: 'ACL Anthology',
+            topics: ['multilingual', 'evaluation']
+        },
+        {
+            key: 'musazade-2025-crosslingual',
+            year: 2025,
+            title: 'Cross-Lingual Sentence-Level Skill Identification in English and Danish Job Advertisements',
+            authors: ['Nurlan Musazade', 'Mike Zhang', 'J\u00f3zsef Mezei'],
+            venue: 'ICNLSP 2025',
+            url: 'https://aclanthology.org/2025.icnlsp-1.40/',
+            linkLabel: 'ACL Anthology',
+            topics: ['multilingual', 'job-market', 'ie']
+        },
+        {
+            key: 'zhang-2025-talentclef',
+            year: 2025,
+            title: 'NLPnorth@TalentCLEF 2025: Comparing Discriminative, Contrastive, and Prompt-Based Methods for Job Title and Skill Matching',
+            authors: ['Mike Zhang', 'Rob van der Goot'],
+            venue: 'CLEF 2025 Working Notes',
+            url: 'https://arxiv.org/abs/2506.19058',
+            linkLabel: 'arXiv',
+            topics: ['job-market', 'ie']
+        },
+
+        /* 2024 */
+        {
+            key: 'singh-2024-aya',
+            year: 2024,
+            title: 'Aya Dataset: An Open-Access Collection for Multilingual Instruction Tuning',
+            authors: [
+                'Shivalika Singh*', 'Freddie Vargus*', 'Daniel D\u2019souza*', 'B\u00f6rje F. Karlsson*',
+                'Abinaya Mahendiran*', 'Wei-Yin Ko*', 'Herumb Shandilya*', 'Jay Patel',
+                'Deividas Mataciunas', 'Laura O\u2019Mahony', 'Mike Zhang', 'Ramith Hettiarachchi',
+                'Joseph Wilson', 'Marina Machado', 'Luisa Souza Moura', 'Dominik Krzemi\u0144ski',
+                'Hakimeh Fadaei', '\u0130rem Erg\u00fcn', 'Ifeoma Okoh', 'Aisha Alaagib',
+                'Oshan Ivantha Mudannayake', 'Zaid Alyafeai', 'Vu Minh Chien', 'Sebastian Ruder',
+                'Surya Guthikonda', 'Emad A. Alghamdi', 'Sebastian Gehrmann', 'Niklas Muennighoff',
+                'Max Bartolo', 'Julia Kreutzer', 'Ahmet \u00dcst\u00fcn', 'Marzieh Fadaee',
+                'Sara Hooker'
+            ],
+            venue: 'ACL 2024',
+            url: 'https://aclanthology.org/2024.acl-long.620/',
+            linkLabel: 'ACL Anthology',
+            topics: ['multilingual'],
+            selected: true
+        },
+        {
+            key: 'zhang-2024-nnose',
+            year: 2024,
+            title: 'NNOSE: Nearest Neighbor Occupational Skill Extraction',
+            authors: ['Mike Zhang', 'Rob van der Goot', 'Min-Yen Kan', 'Barbara Plank'],
+            venue: 'EACL 2024',
+            url: 'https://aclanthology.org/2024.eacl-long.35/',
+            linkLabel: 'ACL Anthology',
+            topics: ['job-market', 'ie']
+        },
+        {
+            key: 'zhang-2024-entity-linking',
+            year: 2024,
+            title: 'Entity Linking in the Job Market Domain',
+            authors: ['Mike Zhang', 'Rob van der Goot', 'Barbara Plank'],
+            venue: 'EACL Findings 2024',
+            url: 'https://aclanthology.org/2024.findings-eacl.28/',
+            linkLabel: 'ACL Anthology',
+            topics: ['job-market', 'ie']
+        },
+        {
+            key: 'barrett-2024-domains',
+            year: 2024,
+            title: 'Can Humans Identify Domains?',
+            authors: ['Maria Barrett*', 'Max M\u00fcller-Eberstein*', 'Elisa Bassignana*', 'Amalie Brogaard Pauli*', 'Mike Zhang*', 'Rob van der Goot*'],
+            venue: 'LREC-COLING 2024',
+            url: 'https://aclanthology.org/2024.lrec-main.245/',
+            linkLabel: 'ACL Anthology',
+            topics: ['evaluation']
+        },
+        {
+            key: 'zhang-2024-sefi',
+            year: 2024,
+            title: 'Leveraging Large Language Models for Actionable Course Evaluation Student Feedback to Lecturers',
+            authors: ['Mike Zhang', 'Euan D. Lindsay', 'Frederik Thorbensen', 'Danny B\u00f8gsted Poulsen', 'Johannes Bjerva'],
+            venue: 'SEFI 2024',
+            url: 'https://zenodo.org/records/14299945',
+            linkLabel: 'Zenodo / SEFI',
+            topics: ['education']
+        },
+        {
+            key: 'senger-2024-survey',
+            year: 2024,
+            title: 'Deep Learning-based Computational Job Market Analysis: A Survey on Skill Extraction and Classification from Job Postings',
+            authors: ['Elena Senger', 'Mike Zhang', 'Rob van der Goot', 'Barbara Plank'],
+            venue: 'NLP4HR (EACL Workshop) 2024',
+            url: 'https://aclanthology.org/2024.nlp4hr-1.1/',
+            linkLabel: 'ACL Anthology',
+            topics: ['job-market', 'ie']
+        },
+        {
+            key: 'nguyen-2024-rethinking',
+            year: 2024,
+            title: 'Rethinking Skill Extraction in the Job Market Domain using Large Language Models',
+            authors: ['Khanh Cao Nguyen', 'Mike Zhang', 'Syrielle Montariol', 'Antoine Bosselut'],
+            venue: 'NLP4HR (EACL Workshop) 2024',
+            url: 'https://aclanthology.org/2024.nlp4hr-1.3/',
+            linkLabel: 'ACL Anthology',
+            topics: ['job-market', 'ie']
+        },
+        {
+            key: 'magron-2024-jobskape',
+            year: 2024,
+            title: 'JOBSKAPE: A Framework for Generating Synthetic Job Postings to Enhance Skill Matching',
+            authors: ['Antoine Magron', 'Anna Dai', 'Mike Zhang', 'Syrielle Montariol', 'Antoine Bosselut'],
+            venue: 'NLP4HR (EACL Workshop) 2024',
+            url: 'https://aclanthology.org/2024.nlp4hr-1.4/',
+            linkLabel: 'ACL Anthology',
+            topics: ['job-market', 'ie']
+        },
+        {
+            key: 'zhang-2024-thesis',
+            year: 2024,
+            title: 'Computational Job Market Analysis with Natural Language Processing',
+            authors: ['Mike Zhang'],
+            venue: 'Ph.D. Thesis, IT University of Copenhagen',
+            url: 'https://arxiv.org/abs/2404.18977',
+            linkLabel: 'arXiv',
+            bibType: 'phdthesis',
+            topics: ['job-market', 'ie']
+        },
+        {
+            key: 'falk-2024-srw',
+            year: 2024,
+            title: 'Proceedings of the 18th Conference of the EACL: Student Research Workshop',
+            authors: ['Neele Falk', 'Sara Papi', 'Mike Zhang (Eds.)'],
+            venue: 'EACL SRW 2024',
+            url: 'https://aclanthology.org/2024.eacl-srw.0/',
+            linkLabel: 'ACL Anthology',
+            bibType: 'proceedings',
+            topics: []
+        },
+
+        /* 2023 */
+        {
+            key: 'zhang-2023-escoxlmr',
+            year: 2023,
+            title: 'ESCOXLM-R: Multilingual Taxonomy-driven Pre-training for the Job Market Domain',
+            authors: ['Mike Zhang', 'Rob van der Goot', 'Barbara Plank'],
+            venue: 'ACL 2023',
+            url: 'https://aclanthology.org/2023.acl-long.662/',
+            linkLabel: 'ACL Anthology',
+            topics: ['multilingual', 'job-market', 'ie'],
+            selected: true
+        },
+
+        /* 2022 */
+        {
+            key: 'zhang-2022-skillspan',
+            year: 2022,
+            title: 'SkillSpan: Hard and Soft Skill Extraction from English Job Postings',
+            authors: ['Mike Zhang*', 'Kristian N\u00f8rgaard Jensen*', 'Sif Dam Sonniks', 'Barbara Plank'],
+            venue: 'NAACL 2022',
+            url: 'https://aclanthology.org/2022.naacl-main.366/',
+            linkLabel: 'ACL Anthology',
+            topics: ['job-market', 'ie'],
+            selected: true
+        },
+        {
+            key: 'bassignana-2022-evidence',
+            year: 2022,
+            title: 'Evidence > Intuition: Transferability Estimation for Encoder Selection',
+            authors: ['Elisa Bassignana*', 'Max M\u00fcller-Eberstein*', 'Mike Zhang*', 'Barbara Plank'],
+            venue: 'EMNLP 2022',
+            url: 'https://aclanthology.org/2022.emnlp-main.283/',
+            linkLabel: 'ACL Anthology',
+            topics: ['evaluation']
+        },
+        {
+            key: 'ulmer-2022-standards',
+            year: 2022,
+            title: 'Experimental Standards for Deep Learning in Natural Language Processing Research',
+            authors: ['Dennis Ulmer', 'Elisa Bassignana', 'Max M\u00fcller-Eberstein', 'Daniel Varab', 'Mike Zhang', 'Rob van der Goot', 'Christian Hardmeier', 'Barbara Plank'],
+            venue: 'EMNLP Findings 2022',
+            note: 'Outstanding Paper Award (ICLR ML Eval Standards Workshop)',
+            url: 'https://aclanthology.org/2022.findings-emnlp.196/',
+            linkLabel: 'ACL Anthology',
+            topics: ['evaluation']
+        },
+        {
+            key: 'zhang-2022-kompetencer',
+            year: 2022,
+            title: 'Kompetencer: Fine-grained Skill Classification in Danish Job Postings via Distant Supervision and Transfer Learning',
+            authors: ['Mike Zhang*', 'Kristian N\u00f8rgaard Jensen*', 'Barbara Plank'],
+            venue: 'LREC 2022',
+            url: 'https://aclanthology.org/2022.lrec-1.46/',
+            linkLabel: 'ACL Anthology',
+            topics: ['multilingual', 'job-market', 'ie']
+        },
+        {
+            key: 'zhang-2022-weak-supervision',
+            year: 2022,
+            title: 'Skill Extraction from Job Postings using Weak Supervision',
+            authors: ['Mike Zhang', 'Kristian N\u00f8rgaard Jensen', 'Rob van der Goot', 'Barbara Plank'],
+            venue: 'RecSysHR (RecSys Workshop) 2022',
+            url: 'https://ceur-ws.org/Vol-3218/RecSysHR2022-paper_10.pdf',
+            linkLabel: 'CEUR-WS',
+            topics: ['job-market', 'ie']
+        },
+
+        /* 2021 */
+        {
+            key: 'zhang-2021-cartography',
+            year: 2021,
+            title: 'Cartography Active Learning',
+            authors: ['Mike Zhang', 'Barbara Plank'],
+            venue: 'EMNLP Findings 2021',
+            url: 'https://aclanthology.org/2021.findings-emnlp.36/',
+            linkLabel: 'ACL Anthology',
+            topics: ['evaluation']
+        },
+        {
+            key: 'jensen-2021-deid',
+            year: 2021,
+            title: 'De-identification of Privacy-related Entities in Job Postings',
+            authors: ['Kristian N\u00f8rgaard Jensen*', 'Mike Zhang*', 'Barbara Plank'],
+            venue: 'NoDaLiDa 2021',
+            url: 'https://aclanthology.org/2021.nodalida-main.21/',
+            linkLabel: 'ACL Anthology',
+            topics: ['job-market', 'ie']
+        },
+
+        /* 2019 */
+        {
+            key: 'zhang-2019-translationese',
+            year: 2019,
+            title: 'The Effect of Translationese in Machine Translation Test Sets',
+            authors: ['Mike Zhang', 'Antonio Toral'],
+            venue: 'WMT 2019',
+            url: 'https://aclanthology.org/W19-5208/',
+            linkLabel: 'ACL Anthology',
+            topics: ['multilingual', 'evaluation']
+        },
+        {
+            key: 'zhang-2019-grunn',
+            year: 2019,
+            title: 'Grunn2019 at SemEval-2019 Task 5: Shared Task on Multilingual Detection of Hate',
+            authors: ['Mike Zhang*', 'Roy David*', 'Leon Graumans*', 'Gerben Timmerman*'],
+            venue: 'SemEval 2019',
+            url: 'https://aclanthology.org/S19-2069/',
+            linkLabel: 'ACL Anthology',
+            topics: ['multilingual']
+        }
+    ];
+
+    /* ---------- Clipboard helper ---------- */
+    function copyText(text, btn, defaultLabel) {
+        function confirm() {
+            btn.textContent = 'Copied \u2713';
+            window.clearTimeout(btn._t);
+            btn._t = window.setTimeout(function () {
+                btn.textContent = defaultLabel;
+            }, 1600);
+        }
+        if (navigator.clipboard && window.isSecureContext) {
+            navigator.clipboard.writeText(text).then(confirm).catch(fallback);
+        } else {
+            fallback();
+        }
+        function fallback() {
+            var ta = document.createElement('textarea');
+            ta.value = text;
+            ta.setAttribute('readonly', '');
+            ta.style.position = 'fixed';
+            ta.style.opacity = '0';
+            document.body.appendChild(ta);
+            ta.select();
+            try { document.execCommand('copy'); confirm(); } catch (e) {}
+            document.body.removeChild(ta);
+        }
+    }
+
+    /* ---------- Theme toggle ---------- */
     (function () {
         var btn = document.getElementById('theme-toggle');
         if (!btn) return;
         var media = window.matchMedia('(prefers-color-scheme: dark)');
+        function current() {
+            return document.documentElement.getAttribute('data-theme') || (media.matches ? 'dark' : 'light');
+        }
+        function sync() {
+            var dark = current() === 'dark';
+            btn.setAttribute('aria-pressed', String(dark));
+            btn.setAttribute('aria-label', dark ? 'Switch to light theme' : 'Switch to dark theme');
+            btn.setAttribute('title', dark ? 'Switch to light theme' : 'Switch to dark theme');
+        }
+        sync();
         btn.addEventListener('click', function () {
-            var cur = document.documentElement.getAttribute('data-theme') || (media.matches ? 'dark' : 'light');
-            var next = cur === 'dark' ? 'light' : 'dark';
+            var next = current() === 'dark' ? 'light' : 'dark';
             document.documentElement.setAttribute('data-theme', next);
             try { localStorage.setItem('theme', next); } catch (e) {}
+            sync();
+        });
+        if (media.addEventListener) media.addEventListener('change', sync);
+    })();
+
+    /* ---------- Copy email ---------- */
+    (function () {
+        var btn = document.getElementById('copy-email');
+        if (!btn) return;
+        var label = btn.textContent;
+        btn.addEventListener('click', function () {
+            copyText(['mike.zhang', 'di.ku.dk'].join('@'), btn, label);
         });
     })();
 
-    /* Reveal on scroll */
+    /* ---------- Publications rendering & filtering ---------- */
     (function () {
-        var items = document.querySelectorAll('.reveal');
-        if (!('IntersectionObserver' in window)) {
-            items.forEach(function (el) { el.classList.add('in'); });
-            return;
+        var container = document.getElementById('pub-container');
+        var totalEl = document.getElementById('pub-total');
+        var showAllBtn = document.getElementById('show-all-btn');
+        var searchInput = document.getElementById('pub-search');
+        var tabBtns = Array.prototype.slice.call(document.querySelectorAll('.tab-btn'));
+        var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+        if (!container) return;
+
+        if (totalEl) totalEl.textContent = String(PUBLICATIONS.length);
+
+        var state = { mode: 'selected', topic: 'all', query: '' };
+        var MAX_AUTHORS = 6;
+        var LEAD_AUTHORS = 3;
+        var pubMap = {};
+        PUBLICATIONS.forEach(function (p) { pubMap[p.key] = p; });
+
+        function esc(str) {
+            return str.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
         }
-        var io = new IntersectionObserver(function (entries) {
-            entries.forEach(function (e) {
-                if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
-            });
-        }, { threshold: 0.1 });
-        items.forEach(function (el) { io.observe(el); });
-        setTimeout(function () {
-            items.forEach(function (el) {
-                if (!el.classList.contains('in')) el.classList.remove('d1', 'd2', 'd3');
-            });
-        }, 900);
-    })();
 
-    /* Scrollspy for the rail table of contents.
+        function highlightMe(name) {
+            var safe = esc(name);
+            return /^Mike Zhang/.test(name) ? '<strong>' + safe + '</strong>' : safe;
+        }
 
-       Position-based rather than IntersectionObserver: the final section sits at
-       the bottom of the page, so it can never scroll far enough up to cross a
-       detection band in the upper viewport - the page runs out of scroll first.
-       Hence the explicit "scrolled to the bottom" case, which always wins. */
-    (function () {
-        var pairs = [];
-        Array.prototype.forEach.call(document.querySelectorAll('.toc a'), function (a) {
-            var section = document.querySelector(a.getAttribute('href'));
-            if (section) pairs.push({ link: a, section: section });
-        });
-        if (!pairs.length) return;
-
-        var ticking = false;
-
-        function update() {
-            ticking = false;
-            var scrolled = window.pageYOffset;
-            var line = scrolled + window.innerHeight * 0.3;
-            var atBottom = window.innerHeight + scrolled >= document.documentElement.scrollHeight - 2;
-            var idx = 0;
-
-            if (atBottom) {
-                idx = pairs.length - 1;
-            } else {
-                for (var i = 0; i < pairs.length; i++) {
-                    if (pairs[i].section.getBoundingClientRect().top + scrolled <= line) idx = i;
-                }
+        function formatAuthors(p, expanded) {
+            var list = p.authors;
+            if (p.consortium) {
+                var lead = list.slice(0, LEAD_AUTHORS).map(highlightMe).join(', ');
+                var me = list.find(function (a) { return /^Mike Zhang/.test(a); });
+                var head = me ? lead + ', \u2026, ' + highlightMe(me) + ', et al.' : lead + ', et al.';
+                return head + ' <span class="pub-note">(' + esc(p.consortium) + ')</span>';
             }
-            pairs.forEach(function (p, i) { p.link.classList.toggle('active', i === idx); });
+            if (list.length <= MAX_AUTHORS) {
+                return list.map(highlightMe).join(', ');
+            }
+            if (expanded) {
+                return list.map(highlightMe).join(', ') +
+                    ' <button type="button" class="author-toggle" data-authors-toggle="' + esc(p.key) + '" data-expanded="true">(show less)</button>';
+            }
+
+            var meIdx = -1;
+            for (var i = 0; i < list.length; i++) {
+                if (/^Mike Zhang/.test(list[i])) { meIdx = i; break; }
+            }
+
+            var shown = list.slice(0, LEAD_AUTHORS).map(highlightMe);
+            var text = '';
+            var hiddenCount = list.length - LEAD_AUTHORS;
+
+            if (meIdx >= LEAD_AUTHORS) {
+                text = shown.join(', ') + ', \u2026, ' + highlightMe(list[meIdx]);
+                if (meIdx < list.length - 1) text += ', et al.';
+                hiddenCount = list.length - LEAD_AUTHORS - 1;
+            } else {
+                text = shown.join(', ') + ', et al.';
+            }
+
+            return text + ' <button type="button" class="author-toggle" data-authors-toggle="' + esc(p.key) + '" data-expanded="false">(+' + hiddenCount + ' more)</button>';
         }
 
-        function onScroll() {
-            if (!ticking) { ticking = true; window.requestAnimationFrame(update); }
+        function buildBibtex(p) {
+            var type = p.bibType || 'inproceedings';
+            var venueField = type === 'article' ? 'journal'
+                : type === 'phdthesis' ? 'school'
+                : type === 'misc' ? 'howpublished'
+                : 'booktitle';
+            var cleanAuthors = p.authors.map(function (a) {
+                return a.replace(/\*$/, '').replace(/ \(Eds\.\)$/, '');
+            }).join(' and ');
+            if (p.consortium) cleanAuthors += ' and others';
+            var lines = [
+                '@' + type + '{' + p.key + ',',
+                '  title     = {' + p.title + '},',
+                '  author    = {' + cleanAuthors + '},',
+                '  ' + venueField + ' = {' + p.venue + '},',
+                '  year      = {' + p.year + '}' + (p.url ? ',' : '')
+            ];
+            if (p.url) lines.push('  url       = {' + p.url + '}');
+            lines.push('}');
+            return lines.join('\n');
         }
 
-        update();
-        window.addEventListener('scroll', onScroll, { passive: true });
-        window.addEventListener('resize', onScroll);
-        window.addEventListener('hashchange', onScroll);
+        function renderItem(p) {
+            var bibId = 'bib-' + p.key;
+            var bibText = buildBibtex(p);
+            return (
+                '<li class="pub-item">' +
+                    '<a class="pub-title" href="' + esc(p.url) + '" target="_blank" rel="noopener">' + esc(p.title) + '</a>' +
+                    '<div class="pub-authors" id="authors-' + esc(p.key) + '">' + formatAuthors(p, false) + '</div>' +
+                    '<div class="pub-meta">' +
+                        '<span class="pub-venue">' + esc(p.venue) + '</span>' +
+                        (p.note ? '<span class="pub-note">' + esc(p.note) + '</span>' : '') +
+                        '<a class="pub-action" href="' + esc(p.url) + '" target="_blank" rel="noopener">' + esc(p.linkLabel || 'Paper') + '</a>' +
+                        '<button type="button" class="pub-action" data-bib="' + bibId + '" aria-expanded="false" aria-controls="' + bibId + '">BibTeX</button>' +
+                    '</div>' +
+                    '<div class="bib-box" id="' + bibId + '" hidden>' +
+                        '<div class="bib-bar">' +
+                            '<span>BibTeX</span>' +
+                            '<button type="button" class="copy-btn" data-copy-bib="' + bibId + '">Copy</button>' +
+                        '</div>' +
+                        '<pre class="bib-pre">' + esc(bibText) + '</pre>' +
+                    '</div>' +
+                '</li>'
+            );
+        }
+
+        function render() {
+            var q = state.query.trim().toLowerCase();
+            var useAll = state.mode === 'all' || state.topic !== 'all' || q.length > 0;
+
+            var list = PUBLICATIONS.filter(function (p) {
+                if (!useAll && !p.selected) return false;
+                if (state.topic !== 'all' && p.topics.indexOf(state.topic) === -1) return false;
+                if (q) {
+                    var hay = (p.title + ' ' + p.authors.join(' ') + ' ' + (p.consortium || '') + ' ' + p.venue + ' ' + p.year).toLowerCase();
+                    if (hay.indexOf(q) === -1) return false;
+                }
+                return true;
+            });
+
+            if (!list.length) {
+                container.innerHTML = '<p class="pub-empty">No matching publications.</p>';
+            } else if (useAll) {
+                var byYear = {};
+                var years = [];
+                list.forEach(function (p) {
+                    if (!byYear[p.year]) { byYear[p.year] = []; years.push(p.year); }
+                    byYear[p.year].push(p);
+                });
+                years.sort(function (a, b) { return b - a; });
+                container.innerHTML = years.map(function (y) {
+                    return '<h3 class="year-heading">' + y + '</h3><ul class="pub-list">' + byYear[y].map(renderItem).join('') + '</ul>';
+                }).join('');
+            } else {
+                container.innerHTML = '<ul class="pub-list">' + list.map(renderItem).join('') + '</ul>';
+            }
+
+            tabBtns.forEach(function (btn) {
+                btn.setAttribute('aria-pressed', String(btn.getAttribute('data-mode') === (useAll ? 'all' : 'selected')));
+            });
+            filterBtns.forEach(function (btn) {
+                btn.setAttribute('aria-pressed', String(btn.getAttribute('data-topic') === state.topic));
+            });
+            if (showAllBtn) {
+                showAllBtn.textContent = useAll ? 'Show selected publications' : 'Show all ' + PUBLICATIONS.length + ' publications';
+            }
+        }
+
+        container.addEventListener('click', function (e) {
+            var authorBtn = e.target.closest('[data-authors-toggle]');
+            if (authorBtn) {
+                var key = authorBtn.getAttribute('data-authors-toggle');
+                var pub = pubMap[key];
+                var wrap = document.getElementById('authors-' + key);
+                if (!pub || !wrap) return;
+                var isExpanded = authorBtn.getAttribute('data-expanded') === 'true';
+                wrap.innerHTML = formatAuthors(pub, !isExpanded);
+                return;
+            }
+            var bibBtn = e.target.closest('[data-bib]');
+            if (bibBtn) {
+                var box = document.getElementById(bibBtn.getAttribute('data-bib'));
+                if (!box) return;
+                var open = !box.hidden;
+                box.hidden = open;
+                bibBtn.setAttribute('aria-expanded', String(!open));
+                return;
+            }
+            var copyBtn = e.target.closest('[data-copy-bib]');
+            if (copyBtn) {
+                var parent = document.getElementById(copyBtn.getAttribute('data-copy-bib'));
+                var pre = parent && parent.querySelector('pre');
+                if (pre) copyText(pre.textContent.trim(), copyBtn, 'Copy');
+            }
+        });
+
+        tabBtns.forEach(function (btn) {
+            btn.addEventListener('click', function () {
+                state.mode = btn.getAttribute('data-mode');
+                if (state.mode === 'selected') {
+                    state.topic = 'all';
+                    if (searchInput) searchInput.value = '';
+                    state.query = '';
+                }
+                render();
+            });
+        });
+
+        filterBtns.forEach(function (btn) {
+            btn.addEventListener('click', function () {
+                state.topic = btn.getAttribute('data-topic');
+                render();
+            });
+        });
+
+        if (searchInput) {
+            searchInput.addEventListener('input', function () {
+                state.query = searchInput.value;
+                render();
+            });
+        }
+
+        if (showAllBtn) {
+            showAllBtn.addEventListener('click', function () {
+                var showingAll = state.mode === 'all' || state.topic !== 'all' || state.query.trim().length > 0;
+                state.mode = showingAll ? 'selected' : 'all';
+                if (state.mode === 'selected') {
+                    state.topic = 'all';
+                    if (searchInput) searchInput.value = '';
+                    state.query = '';
+                }
+                render();
+            });
+        }
+
+        render();
     })();
-</script>
 
-<script>
-    /* Footer date: read from the page's own Last-Modified header, so it tracks
-       the last deploy instead of needing a hand-edit. Hidden entirely if the
-       browser can't determine a date. */
+    /* ---------- Top-level page tabs with URL hash sync ---------- */
+    (function () {
+        var tabs = Array.prototype.slice.call(document.querySelectorAll('.page-tab'));
+        var panels = Array.prototype.slice.call(document.querySelectorAll('.tab-panel'));
+        if (!tabs.length) return;
+
+        var valid = {};
+        tabs.forEach(function (t) { valid[t.getAttribute('data-tab')] = true; });
+
+        function tabFromHash() {
+            var h = (window.location.hash || '').replace(/^#/, '');
+            if (valid[h]) return h;
+            return 'home';
+        }
+
+        function activate(name, updateHash) {
+            if (!valid[name]) name = 'home';
+            tabs.forEach(function (t) {
+                var active = t.getAttribute('data-tab') === name;
+                t.setAttribute('aria-selected', String(active));
+                t.tabIndex = active ? 0 : -1;
+            });
+            panels.forEach(function (p) {
+                p.hidden = (p.id !== 'panel-' + name);
+            });
+            if (updateHash && window.history && window.history.replaceState) {
+                var nextUrl = name === 'home'
+                    ? window.location.pathname + window.location.search
+                    : '#' + name;
+                window.history.replaceState(null, '', nextUrl);
+            }
+        }
+
+        tabs.forEach(function (t, idx) {
+            t.addEventListener('click', function () {
+                activate(t.getAttribute('data-tab'), true);
+            });
+            t.addEventListener('keydown', function (e) {
+                if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+                    e.preventDefault();
+                    var next = (idx + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length;
+                    tabs[next].focus();
+                    activate(tabs[next].getAttribute('data-tab'), true);
+                }
+            });
+        });
+
+        window.addEventListener('hashchange', function () {
+            activate(tabFromHash(), false);
+        });
+
+        activate(tabFromHash(), false);
+    })();
+
+    /* ---------- Footer updated date ---------- */
     (function () {
         var t = document.getElementById('updated');
-        if (!t) return;
+        var wrap = document.getElementById('updated-wrap');
+        if (!t || !wrap) return;
         var d = new Date(document.lastModified);
         if (isNaN(d.getTime())) return;
         t.dateTime = d.toISOString().slice(0, 10);
         t.textContent = d.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
-        if (t.parentNode) t.parentNode.hidden = false;
+        wrap.hidden = false;
     })();
 </script>
 
